@@ -1,5 +1,5 @@
 #User Profile
-## 3.1. Display profile
+## 3.1. Display Profile
 | Title  | Description |
 | ------------- | ------------- |
 | Name | DisplayProfile |
@@ -7,7 +7,7 @@
 | Participating Actors | User |
 | Goal  | User has a profile with username and contact information. |
 | Trigger | Create a new user. |
-| Precondition  | New user wants to sign up  |
+| Precondition  | New user wants to sign up.  |
 | Postcondition  | New user signed up and has a profile.  |
 | Basic Flow  | ... |
 
