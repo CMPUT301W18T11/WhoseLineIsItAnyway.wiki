@@ -3,7 +3,7 @@
 | Title                | Description  |
 | :------------------- | :----------- |
 | Name | ViewTask |
-| User Story | [US02.01.01](../User-Stories#us-020101) |
+| User Story | [US02.01.01](../wiki/User-Stories#us-020101) |
 | Participating Actors | Content Cell |
 | Goal | Content Cell |
 | Trigger | Content Cell |
