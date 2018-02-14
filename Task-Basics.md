@@ -4,14 +4,14 @@ As a task requester, I want to add a task to my tasks, each denoted with a title
 
 |||
 | ------------- | ------------- |
-| Name | Content Cell  |
-| User Story  | Content Cell  |
+| Name | Add Task  |
+| User Story  | Content  Cell  |
 | Participating Actors | Content Cell  |
 | Goal  | Content Cell  |
 | Trigger | Content Cell  |
 | Precondition  | Content Cell  |
 | Postcondition  | Content Cell  |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1.  |
 
 ## 1.2. View Tasks
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
