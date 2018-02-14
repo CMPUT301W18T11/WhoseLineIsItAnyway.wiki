@@ -1,5 +1,3 @@
-# User Stories
-
 ## Task Basics
 
 ### US 01.01.01
