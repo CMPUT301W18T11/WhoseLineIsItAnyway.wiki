@@ -1,7 +1,17 @@
 # Task Basics
-## 1.1. Add Task
-### User Story
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+## 4.1 
+
+|||
+| ------------- | ------------- |
+| Name | SearchIncompleteTaskByDescriptionKeywords  |
+| User Story  | As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords. |
+| Participating Actors | Task providers  |
+| Goal  | Report back all incomplete tasks with descriptions that match keywords or that none were found |
+| Trigger | User selects the “Search…” button and initiates a search |
+| Precondition  | The Task provider knows the keywords they wish to search for and has entered them |
+| Postcondition  | If matching tasks are found, show these results to the Task provider   |
+| Basic Flow  | 1. TEST ONE
+2. TEST TWO  |
 
 ## 1.2. View Tasks
 ### User Story
