@@ -2,6 +2,7 @@
 ## 1.1. Add Task
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
+|||
 | ------------- | ------------- |
 | Name | Content Cell  |
 | User Story  | Content Cell  |
