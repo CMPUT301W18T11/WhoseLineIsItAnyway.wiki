@@ -1,4 +1,3 @@
-#User Profile
 ## 3.1. Display Profile
 | Title  | Description |
 | ------------- | ------------- |
