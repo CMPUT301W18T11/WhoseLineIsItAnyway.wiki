@@ -11,6 +11,14 @@
 | Postcondition | The full summary of a given task is displayed to the requester or provider by the system |
 | Basic Flow | 1. Task is selected by user<br>2. System shows new screen<br>3. System displays full summary of selected task to user |
 
-## 2.2. Case-Name
-### User Story
-As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.
+## 2.2. Attach Status to Task (Requested, Bidded, Assigned, Done)
+| Title                | Description  |
+| :------------------- | :----------- |
+| Name | TaskStatusPropertyDisplay |
+| User Story | [US02.02.01](../wiki/User-Stories#us-020201) |
+| Participating Actors | Task Requester, Task Provider |
+| Goal | Have tasks that can display a status of requested, bidded, assigned, or done. |
+| Trigger | Inherent to task; status changes dependent on how user manipulates the task |
+| Precondition | A task exists to be modified |
+| Postcondition | Dependent on user action, task will show an appropriate status |
+| Basic Flow | 1. Task is selected by user<br>2. System shows new screen<br>3. User edits tasks (to assign, request, etc.)<br>4.System assigns a new status to the task |
