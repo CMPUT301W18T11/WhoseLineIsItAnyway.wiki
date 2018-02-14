@@ -1,7 +1,5 @@
 Requirements Specification
-[User Stories](../wiki/User-Stories)
-[Glossary](../wiki/Glossary)
-[Roadmap](../wiki/Roadmap)
+[User Stories](../wiki/User-Stories) [Glossary](../wiki/Glossary) [Roadmap](../wiki/Roadmap)
 
 1. [Task Basics](../wiki/Task-Basics)
 2. [Task Details](../wiki/Task-Details)
