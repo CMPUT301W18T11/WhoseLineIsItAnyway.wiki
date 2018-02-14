@@ -2,7 +2,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | DisplayProfile |
-| User Story  | As a user, I want a profile with a unique username and my contact information. |
+| User Story  | [US03.01.01](../wiki/User-Stories#us-030101) |
 | Participating Actors | User |
 | Goal  | User has a profile with username and contact information. |
 | Trigger | Create a new user. |
@@ -15,7 +15,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | EditProfile  |
-| User Story  | As a user, I want to edit the contact information in my profile. |
+| User Story  | [US03.02.01](../wiki/User-Stories#us-030201) |
 | Participating Actors | User |
 | Goal  | User edits contact information in their page. |
 | Trigger | User chooses 'Edit' option. |
@@ -27,7 +27,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | RetrieveUserInformation  |
-| User Story  | As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.  |
+| User Story  | [US03.03.01](../wiki/User-Stories#us-030301)  |
 | Participating Actors | User  |
 | Goal  | View contact information of a user.  |
 | Trigger | User clicks on a displayed username. |
