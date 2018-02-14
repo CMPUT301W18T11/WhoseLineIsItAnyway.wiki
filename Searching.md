@@ -3,7 +3,7 @@
 
 |||
 | ------------- | ------------- |
-| Name | SearchIncompleteTaskByDescriptionKeywords  |
+| Name | SearchIncompleteTasksByDescriptionKeywords  |
 | User Story  | As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords. |
 | Participating Actors | Task providers  |
 | Goal  | Report back all incomplete tasks with descriptions that match keywords or that none were found |
