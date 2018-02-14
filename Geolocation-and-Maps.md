@@ -1,16 +1,12 @@
-# Task Basics
-## 1.1. Add Task
+# Geolocation and Maps
+## 10.1. Add Geo Location to Task
 ### User Story
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.
 
-## 1.2. View Tasks
+## 10.2. View Task Geo Location
 ### User Story
-As a task requester, I want to view a list of my tasks, with their titles and statuses.
+As a task requester or provider, I want to view any geo location for a task, on a map.
 
-## 1.3. Edit Task
+## 10.3. Show Map with Tasks
 ### User Story
-As a task requester, I want to edit the details for any one of my tasks.
-
-## 1.4. Delete Task
-### User Story
-As a task requester, I want to delete a task of mine.
+As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.
