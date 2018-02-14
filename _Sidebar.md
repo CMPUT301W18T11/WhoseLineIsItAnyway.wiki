@@ -1,6 +1,7 @@
 [User Stories](../wiki/User-Stories)  
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)
+[Storyboard](../wiki/Storyboard)
 
 **Requirements Specification**
 1. [Task Basics](../wiki/Task-Basics)
