@@ -1,16 +1,4 @@
-# Task Basics
-## 1.1. Add Task
+# Offline behavior
+## 8.1. Add Tasks Offline/Sync Tasks when Online
 ### User Story
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
-
-## 1.2. View Tasks
-### User Story
-As a task requester, I want to view a list of my tasks, with their titles and statuses.
-
-## 1.3. Edit Task
-### User Story
-As a task requester, I want to edit the details for any one of my tasks.
-
-## 1.4. Delete Task
-### User Story
-As a task requester, I want to delete a task of mine.
+As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.
