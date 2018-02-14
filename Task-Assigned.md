@@ -1,13 +1,13 @@
 # Task Assigned
-## 4.1 Search Incomplete Tasks by Keywords
+## 6.1 Display Assigned Tasks with Properties (TR Username, task title, task status, accepted bid)
 
 |||
 | ------------- | ------------- |
-| Name | SearchIncompleteTasksByDescriptionKeywords  |
-| User Story  | [US 04.01.01](../wiki/User-Stories#us-040101) |
+| Name | ShowAssignedTasksWithProperties |
+| User Story  | [US 06.01.01](../wiki/User-Stories#us-060101) |
 | Participating Actors | Task providers  |
-| Goal  | Report back all incomplete tasks with descriptions that match keywords or that none were found |
-| Trigger | User selects the “Search…” button and initiates a search |
+| Goal  | View assigned tasks with important properties displayed to the provider fulfilling them |
+| Trigger | Provider selects a task from list of successful bids (tasks assigned to him) |
 | Precondition  | The Task provider knows the keywords they wish to search for and has entered them |
 | Postcondition  | If matching tasks are found, show these results to the Task provider   |
 | Basic Flow  | 1. User selects system option for “Search”<br>2. User is prompted to enter some keywords<br>3. User pushes ‘Search…’ to finalize their request<br>4. The application lists matching tasks with the status of ‘bidded’ or ‘requested’ or returns ‘None found’ if no results match |
