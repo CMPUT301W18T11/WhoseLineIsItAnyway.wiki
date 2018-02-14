@@ -3,34 +3,23 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | AttachPhoto  |
-| User Story  | As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.  |
+| User Story  | [US02.09.01](../wiki/User-Stories#US0901) & [US02.09.02](../wiki/User-Stories#US0902) |
 | Participating Actors | Task Requester  |
 | Goal  | Task Requester attaches photo to the task  |
 | Trigger | Task Requester chooses the Add Photo option  |
 | Precondition  | Task is created and Task Requester has a photo to attach  |
 | Postcondition  | On success, photo is added as a viewable detail to the task  |
-| Basic Flow  | ...  |
+| Basic Flow  | 1. System prompts Task Requester to Choose a photo <br>2. Task Requester is shown his/her photos <br>3. Task Requester browses and chooses photo <br>4. Selected photo is added to task viewable details  |
+| Execptions | 1. If the photo size is over 65535 bytes <br>1.1. System displays error <br>1.2. System returns to step 1 |
 
 ## 9.2. View Task Photo
 | Title  | Description |
 | ------------- | ------------- |
 | Name | ViewTaskPhoto  |
-| User Story  | As a task requester or provider, I want to view any attached photograph for a task.  |
+| User Story  | [US02.09.03](../wiki/User-Stories#US0903)  |
 | Participating Actors | Task Requester or Task Provider  |
 | Goal  | Actor views a task's attached photo  |
 | Trigger | Actor chooses the View Photo option  |
 | Precondition  | Actor is currently viewing the task's profile  |
 | Postcondition  | On success, the task's photo is displayed  |
-| Basic Flow  | ...  |
-
-## 9.3. Manage Photo Size
-| Name  | Second Header |
-| ------------- | ------------- |
-| Name | ManagePhotoSize  |
-| User Story  | As a sys admin, I want each photograph to be under 65536 bytes in size.  |
-| Participating Actors | Sys Admin  |
-| Goal  | Sys Admin   |
-| Trigger | Content Cell  |
-| Precondition  | Content Cell  |
-| Postcondition  | Content Cell  |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. System shows photo |
