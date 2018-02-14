@@ -1,16 +1,12 @@
-# Task Basics
-## 1.1. Add Task
+#User Profile
+## 3.1. Display profile
 ### User Story
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+As a user, I want a profile with a unique username and my contact information.
 
-## 1.2. View Tasks
+## 3.2. Edit profile
 ### User Story
-As a task requester, I want to view a list of my tasks, with their titles and statuses.
+As a user, I want to edit the contact information in my profile.
 
-## 1.3. Edit Task
+## 3.3. Retrieve User Information
 ### User Story
-As a task requester, I want to edit the details for any one of my tasks.
-
-## 1.4. Delete Task
-### User Story
-As a task requester, I want to delete a task of mine.
+As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
