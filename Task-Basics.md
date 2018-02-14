@@ -17,7 +17,7 @@
 |||
 | ---------------- | ---------------- |
 | Name | Content Cell  |
-| User Story  | Content Cell  |
+| User Story  | [US 01.02.01](../wiki/User-Stories#us-010201) |
 | Participating Actors | Content Cell  |
 | Goal  | Content Cell  |
 | Trigger | Content Cell  |
@@ -30,7 +30,7 @@
 |||
 | ---------------- | ---------------- |
 | Name | Content Cell  |
-| User Story  | Content Cell  |
+| User Story  | [US 01.03.01](../wiki/User-Stories#us-010301) |
 | Participating Actors | Content Cell  |
 | Goal  | Content Cell  |
 | Trigger | Content Cell  |
@@ -43,7 +43,7 @@
 |||
 | ---------------- | ---------------- |
 | Name | Content Cell  |
-| User Story  | Content Cell  |
+| User Story  | [US 01.04.01](../wiki/User-Stories#us-010401) |
 | Participating Actors | Content Cell  |
 | Goal  | Content Cell  |
 | Trigger | Content Cell  |
