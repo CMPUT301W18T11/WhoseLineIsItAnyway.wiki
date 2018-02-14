@@ -3,8 +3,8 @@
 ### User Story
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
-## 5.2. 
-### View List of Requested and Bid On Tasks
+## 5.2. View List of Requested and Bid On Tasks
+### User Story
 As a task provider, I want to view a list of tasks with status: requested or bidded, that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
 ## 5.3. Notified of Bid on Requested Task
