@@ -4,13 +4,13 @@
 |||
 | ---------------- | ---------------- |
 | Name | AddTask  |
-| User Story  | As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. |
-| Participating Actors | Task requester |
-| Goal  | Add a task to |
-| Trigger | Content Cell  |
-| Precondition  | Content Cell  |
-| Postcondition  | Content Cell  |
-| Basic Flow  | 1. |
+| User Story  | US 01.01.01 |
+| Participating Actors | Task Requester |
+| Goal  | Task Requester adds a task to tasks list|
+| Trigger | Task Requester clicks "Add Task" button |
+| Precondition  | Task Requester has a title and description for the task |
+| Postcondition  | A new task is added to Task Requester's tasks list, with initial status: requested |
+| Basic Flow  | 1. System prompts Task Requester to enter task title and description.<br> 2. Task Requester enters task title and description.<br> 3. System adds the task to Task Requester's tasks list. |
 
 ## 1.2. View Tasks
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
