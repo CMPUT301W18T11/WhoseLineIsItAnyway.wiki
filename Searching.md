@@ -1,10 +1,10 @@
 # Task Basics
-## 4.1 | US 04.01.01
+## 4.1
 
 |||
 | ------------- | ------------- |
 | Name | SearchIncompleteTasksByDescriptionKeywords  |
-| User Story  | As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords. |
+| User Story  | [US 04.01.01](../User-Stories#us-040101) |
 | Participating Actors | Task providers  |
 | Goal  | Report back all incomplete tasks with descriptions that match keywords or that none were found |
 | Trigger | User selects the “Search…” button and initiates a search |
@@ -18,7 +18,7 @@
 |||
 | ------------- | ------------- |
 | Name | ReturnResultsWithDetails  |
-| User Story  | As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any). |
+| User Story  | [US 04.02.01](../User-Stories#us-040201) |
 | Participating Actors | Task providers  |
 | Goal  | All reported search results should include the requester username, title, status, and the lowest bid thus far |
 | Trigger | User selects the “Search…” button and initiates a search |
