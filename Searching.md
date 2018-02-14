@@ -10,7 +10,7 @@
 | Trigger | User selects the “Search…” button and initiates a search |
 | Precondition  | The Task provider knows the keywords they wish to search for and has entered them |
 | Postcondition  | If matching tasks are found, show these results to the Task provider   |
-| Basic Flow  | 1. TEST ONE 2. TEST TWO  |
+| Basic Flow  | <ol><li>User selects system option for “Search”</li><li>User is prompted to enter some keywords</li></ol>  |
 
 ## 1.2. View Tasks
 ### User Story
