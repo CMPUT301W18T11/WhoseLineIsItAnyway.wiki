@@ -1,9 +1,9 @@
 # Task Assigned
-## 6.1 Requester Display Assigned Task Summary
+## 6.1 Provider Display Assigned Task Summary
 
 |||
 | ------------- | ------------- |
-| Name | RequesterShowAssignedWithProperties |
+| Name | ProviderShowAssignedWithProperties |
 | User Story  | [US 06.01.01](../wiki/User-Stories#us-060101) |
 | Participating Actors | Task provider |
 | Goal  | View assigned tasks with important properties displayed to the provider fulfilling them |
@@ -14,11 +14,11 @@
 <br>
 
 
-## 6.2 Provider Display Assigned Task Summary
+## 6.2 Requester Display Assigned Task Summary
 
 |||
 | ------------- | ------------- |
-| Name |  ProviderShowAssignedWithProperties |
+| Name |  RequesterShowAssignedWithProperties |
 | User Story  | [US 06.02.01](../wiki/User-Stories#us-060201) |
 | Participating Actors | Task requester |
 | Goal  | View assigned tasks with important properties displayed to the requester outsourcing them |
