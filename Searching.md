@@ -13,7 +13,7 @@
 | Basic Flow  | 1. User selects system option for “Search”<br>2. User is prompted to enter some keywords<br>3. User pushes ‘Search…’ to finalize their request<br>4. The application lists matching tasks with the status of ‘bidded’ or ‘requested’ or returns ‘None found’ if no results match |
 <br>
 
-## 4.2 | Return Search Queries with Results
+## 4.2 | Return Search Query Results with Details
 
 |||
 | ------------- | ------------- |
