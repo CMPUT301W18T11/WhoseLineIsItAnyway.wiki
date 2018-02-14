@@ -39,7 +39,7 @@
 | Postcondition  | Task Requester is notified that their task has been bid on. |
 | Basic Flow  | ... |
 
-## 5.4. View Requested Tasks With Bids
+## 5.4. Requestor View Requested Tasks With Bids
 ### User Story
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 | Title  | Description |
@@ -49,22 +49,21 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 | Participating Actors | Task Requestor |
 | Goal  | Task requestor is shown a list of tasks with status bidded. |
 | Trigger | Task Requestor |
-| Precondition  |  |
-| Postcondition  |  |
+| Precondition  | Task requestor wants to view a list of their tasks that have at least one bid |
+| Postcondition  | Task requestor is shown a list of their tasks with at least one bid |
 | Basic Flow  | ... |
 
 ## 5.5. View Bids On a Requested Task
 ### User Story
-As a task requester, I want to view the bids on one of my tasks.
 | Title  | Description |
 | ------------- | ------------- |
 | Name | ViewBidsOnRequestedTask |
-| User Story  |  |
-| Participating Actors |  |
-| Goal  |  |
-| Trigger |  |
-| Precondition  |  |
-| Postcondition  |  |
+| User Story  | As a task requester, I want to view the bids on one of my tasks. |
+| Participating Actors | Task Requestor |
+| Goal  | Task requestor is shown the bids on a specific task. |
+| Trigger | Task requester chooses 'View Bids' option. |
+| Precondition  | Task requestor wants to see a list of bids on a specific task. |
+| Postcondition  | Task requestor is shown a list of bids on a specific task. |
 | Basic Flow  | ... |
 
 ## 5.6. Accept Bid on Requested Task
@@ -73,24 +72,23 @@ As a task requester, I want to accept a bid on one of my tasks, setting its stat
 | Title  | Description |
 | ------------- | ------------- |
 | Name | AcceptBidOnRequestedTask |
-| User Story  |  |
-| Participating Actors |  |
-| Goal  |  |
-| Trigger |  |
-| Precondition  |  |
-| Postcondition  |  |
+| User Story  | As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task. |
+| Participating Actors | Task Requestor |
+| Goal  | Task requestor accepts a bid on one of their tasks. |
+| Trigger | Task requestor selects 'Accept Bid' option. |
+| Precondition  | Task requestor knows which bid they would like to accept. |
+| Postcondition  | The bid is accepted. |
 | Basic Flow  | ... |
 
 ## 5.7. Decline a Bid On a Requested Task
 ### User Story
-As a task requester, I want to decline a bid on one of my tasks.
 | Title  | Description |
 | ------------- | ------------- |
 | Name | DeclineBidOnRequestedTask |
-| User Story  |  |
-| Participating Actors |  |
-| Goal  |  |
-| Trigger |  |
-| Precondition  |  |
-| Postcondition  |  |
+| User Story  | As a task requester, I want to decline a bid on one of my tasks. |
+| Participating Actors | Task Requestor |
+| Goal  | Task requestor would like to decline a bid on one of their tasks. |
+| Trigger | Task requestor selects 'Decline Bid' |
+| Precondition  | Task requestor knows that they want to decline a bid on a task. |
+| Postcondition  | The bid on the task is declined. |
 | Basic Flow  | ... |
