@@ -2,7 +2,7 @@
 ## 3.1. Display profile
 | Title  | Description |
 | ------------- | ------------- |
-| Name | Display Profile |
+| Name | DisplayProfile |
 | User Story  | As a user, I want a profile with a unique username and my contact information. |
 | Participating Actors | User |
 | Goal  | User has a profile with username and contact information. |
@@ -12,10 +12,10 @@
 | Basic Flow  | ... |
 
 
-## 3.2. 
+## 3.2. Edit Profile
 | Title  | Description |
 | ------------- | ------------- |
-| Name | Edit profile  |
+| Name | EditProfile  |
 | User Story  | As a user, I want to edit the contact information in my profile. |
 | Participating Actors | User |
 | Goal  | User edits contact information in their page. |
@@ -24,10 +24,10 @@
 | Postcondition  | User's contact information changes are saved.  |
 | Basic Flow  | ...  |
 
-## 3.3.
+## 3.3. Retrieve User Information
 | Title  | Description |
 | ------------- | ------------- |
-| Name | Retrieve User Information  |
+| Name | RetrieveUserInformation  |
 | User Story  | As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.  |
 | Participating Actors | User  |
 | Goal  | View contact information of a user.  |
