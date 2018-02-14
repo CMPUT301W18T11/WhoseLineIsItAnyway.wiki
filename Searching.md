@@ -4,7 +4,7 @@
 |||
 | ------------- | ------------- |
 | Name | SearchIncompleteTasksByDescriptionKeywords  |
-| User Story  | [US 04.01.01](../User-Stories#us-040101) |
+| User Story  | [US 04.01.01](../wiki/User-Stories#us-040101) |
 | Participating Actors | Task providers  |
 | Goal  | Report back all incomplete tasks with descriptions that match keywords or that none were found |
 | Trigger | User selects the “Search…” button and initiates a search |
@@ -18,7 +18,7 @@
 |||
 | ------------- | ------------- |
 | Name | ReturnResultsWithDetails  |
-| User Story  | [US 04.02.01](../User-Stories#us-040201) |
+| User Story  | [US 04.02.01](../wiki/User-Stories#us-040201) |
 | Participating Actors | Task providers  |
 | Goal  | All reported search results should include the requester username, title, status, and the lowest bid thus far |
 | Trigger | User selects the “Search…” button and initiates a search |
