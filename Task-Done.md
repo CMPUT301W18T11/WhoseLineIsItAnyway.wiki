@@ -1,16 +1,8 @@
-# Task Basics
-## 1.1. Add Task
+# Task Done
+## 7.1. Set Completed Task Status to Done
 ### User Story
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
+As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-## 1.2. View Tasks
+## 7.2. Set Uncompleted Task Status to Requested
 ### User Story
-As a task requester, I want to view a list of my tasks, with their titles and statuses.
-
-## 1.3. Edit Task
-### User Story
-As a task requester, I want to edit the details for any one of my tasks.
-
-## 1.4. Delete Task
-### User Story
-As a task requester, I want to delete a task of mine.
+As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
