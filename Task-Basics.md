@@ -3,10 +3,10 @@
 
 |||
 | ---------------- | ---------------- |
-| Name | Add Task  |
+| Name | AddTask  |
 | User Story  | As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. |
 | Participating Actors | Task requester |
-| Goal  | Content Cell  |
+| Goal  | Add a task to |
 | Trigger | Content Cell  |
 | Precondition  | Content Cell  |
 | Postcondition  | Content Cell  |
