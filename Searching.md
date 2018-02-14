@@ -15,7 +15,7 @@
 <li>User is prompted to enter some keywords</li>
 <li>User pushes ‘Search…’ to finalize their request</li>
 <li>The application lists matching tasks with the status of ‘bidded’ or ‘requested’ or returns ‘None found’ if no results match</li>
-</ol>  |
+</ol><?br>  |
 
 ## 1.2. View Tasks
 ### User Story
