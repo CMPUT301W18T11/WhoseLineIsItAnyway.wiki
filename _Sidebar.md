@@ -1,11 +1,11 @@
 Requirements Specification
 * [Task Basics](../wiki/Task-Basics)
-* Task Details
-* User Profile
-* Searching
-* Task Bidding
-* Task Assigned
-* Task Done
-* Offline Behaviour
-* Photographs
-* Geolocation and Maps
+* Task Details(../wiki/Task-Details)
+* User Profile(../wiki/User-Profile)
+* Searching(../wiki/Searching)
+* Task Bidding(../wiki/Task-Bidding)
+* Task Assigned(../wiki/Task-Assigned)
+* Task Done(../wiki/Task-Done)
+* Offline Behaviour(../wiki/Offline-Behaviour)
+* Photographs(../wiki/Photographs)
+* Geolocation and Maps(../wiki/Geolocation-and-Maps)
