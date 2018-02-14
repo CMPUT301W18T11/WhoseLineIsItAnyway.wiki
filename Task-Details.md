@@ -21,4 +21,4 @@
 | Trigger | Inherent to task; status changes dependent on how user manipulates the task |
 | Precondition | A task exists to be modified |
 | Postcondition | Dependent on user action, task will show an appropriate status |
-| Basic Flow | 1. Task is selected by user<br>2. System shows new screen<br>3. User edits tasks (to assign, request, etc.)<br>4.System assigns a new status to the task |
+| Basic Flow | 1. Task is selected by user<br>2. System shows new screen<br>3. User edits tasks (to assign, request, etc.)<br>4. System assigns a new status to the task |
