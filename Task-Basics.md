@@ -1,17 +1,16 @@
 # Task Basics
 ## 1.1. Add Task
-As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
 |||
 | ------------- | ------------- |
 | Name | Add Task  |
-| User Story  | Content  Cell  |
-| Participating Actors | Content Cell  |
+| User Story  | As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. |
+| Participating Actors | Task requester |
 | Goal  | Content Cell  |
 | Trigger | Content Cell  |
 | Precondition  | Content Cell  |
 | Postcondition  | Content Cell  |
-| Basic Flow  | 1.  |
+| Basic Flow  | 1. |
 
 ## 1.2. View Tasks
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
