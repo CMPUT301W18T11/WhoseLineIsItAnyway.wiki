@@ -3,7 +3,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | AttachPhoto  |
-| User Story  | [US02.09.01](../wiki/User-Stories#US0901) & [US02.09.02](../wiki/User-Stories#US0902) |
+| User Story  | [US02.09.01](../wiki/User-Stories#us-090101) & [US02.09.02](../wiki/User-Stories#us-090201) |
 | Participating Actors | Task Requester  |
 | Goal  | Task Requester attaches photo to the task  |
 | Trigger | Task Requester chooses the Add Photo option  |
@@ -16,7 +16,7 @@
 | Title  | Description |
 | ------------- | ------------- |
 | Name | ViewTaskPhoto  |
-| User Story  | [US02.09.03](../wiki/User-Stories#US0903)  |
+| User Story  | [US02.09.03](../wiki/User-Stories#us-090301)  |
 | Participating Actors | Task Requester or Task Provider  |
 | Goal  | Actor views a task's attached photo  |
 | Trigger | Actor chooses the View Photo option  |
