@@ -8,7 +8,7 @@
 ## LICENSING INFORMATION<br>
 **Copyright(c) Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha (2018)**
 <br>
-<p align="center>**APACHE 2.0 LICENSE</p>
+<p align="center>APACHE 2.0 LICENSE</p>
 <table align="center" border="0px"><tr><td>
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
