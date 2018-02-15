@@ -1,6 +1,5 @@
 # Geolocation and Maps
 ## 10.1. Add Geo Location to Task
-### User Story
 
 |||
 | ---------------- | ---------------- |
@@ -16,6 +15,16 @@
 ## 10.2. View Task Geo Location
 ### User Story
 As a task requester or provider, I want to view any geo location for a task, on a map.
+|||
+| ---------------- | ---------------- |
+| Name | ViewTaskGeolocation  |
+| User Story  | US.10.02.01 |
+| Participating Actors | Task Requester, Task Provider |
+| Goal  | User is able to view the location of a task(on a map) from the Task Details page|
+| Trigger | Task Requester clicks on "View Location" button on the ViewTask screen.|
+| Precondition  | 1. User is either a Task Provider or Task Requestor.<br> 2. Given task has location specified.|
+| Postcondition  |On success application map pops up showing the location of the task on the map.|
+| Basic Flow  | 1. User is a Task Requester or Provider.<br> 2. User navigates to ViewTask screen(for an existing task) from Main Landing page.<br> 3. User clicks on "View Location" <br> 4. Map pops up with the location pinned on the map.|
 
 ## 10.3. Show Map with Tasks
 ### User Story
