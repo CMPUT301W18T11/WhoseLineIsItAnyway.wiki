@@ -1,9 +1,11 @@
 ### COPYRIGHT INFORMATION<br>
+Introduction to Software Engineering - Main Project<br>
 **Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha**
 <br>(C) Copyright 2018<br>
 
-Main Project for  CMPUT 301 W18: LAB H01. University of Alberta.<br>
-TA Supervisor: Sina Dezfuli<br><br>
+Thanks to: Sina Dezfuli (TA Project Supervisor)<br>
+CMPUT 301 W18: LAB H01<br>University of Alberta.<br>
+<br>
 
 ### LICENSING INFORMATION<br>
 
