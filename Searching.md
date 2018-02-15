@@ -26,4 +26,4 @@
 | Precondition  | The task provider has keywords in mind to search for tasks |
 | Postcondition  | If matching tasks are found, show these results to the Task provider and include the key data mentioned in the goal |
 | Basic Flow  | 1. Search conducted<br>2. System returns all matching results with the key details mentioned in goal or none found, if nothing matched |
-| Exceptions  | 4.2.00 - Keywords not filled out; null search criteria<br>4.2.01 - No matching results returned from search<br>4.2.02 - No connectivity to pull matches  |
+| Exceptions  | 4.2.00 - Keywords not filled out properly<br>4.2.01 - No matching results returned from search<br>4.2.02 - No connectivity to pull matches  |
