@@ -11,7 +11,7 @@
 | Precondition  | Task Requester has a title and description for the task |
 | Postcondition  | A new task is added to Task Requester's tasks list, with initial status: requested |
 | Basic Flow  | 1. System prompts Task Requester to enter task title and description.<br> 2. Task Requester enters task title and description.<br> 3. System adds the task to Task Requester's tasks list. |
-| Exceptions  | 1.1.00 - The task to add is a duplicate<br>1.1.01 Task incorrectly filled out  |
+| Exceptions  | 1.1.00 - The task to add is a duplicate<br>1.1.01 - Task incorrectly filled out  |
 
 ## 1.2. View Tasks
 
