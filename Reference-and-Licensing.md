@@ -1,9 +1,11 @@
-### LICENSING AND COPYRIGHT INFORMATION<br>
+### COPYRIGHT INFORMATION<br>
 **Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha**
 <br>(C) Copyright 2018<br>
 
 Main Project for  CMPUT 301 W18: LAB H01. University of Alberta.<br>
 TA Supervisor: Sina Dezfuli<br><br>
+
+### LICENSING INFORMATION<br>
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
