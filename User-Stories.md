@@ -55,13 +55,13 @@ As a task requester, I want to be notified of a bid on my tasks.
 ### US 05.04.01
 As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.
 
-### [US 05.05.01](#US0505)
+### US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 
-### [US 05.06.01](#US0506)
+### US 05.06.01
 As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
 
-### [US 05.07.01](#US0507)
+### US 05.07.01
 As a task requester, I want to decline a bid on one of my tasks.
 
 ## Task Assigned
