@@ -2,6 +2,9 @@
 **Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha**
 <br>(C) Copyright 2018
 
+Main Project for  CMPUT 301 W18: LAB H01. University of Alberta.
+TA Supervisor: Sina Dezfuli
+
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
