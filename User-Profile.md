@@ -8,7 +8,7 @@
 | Trigger | Create a new user. |
 | Precondition  | New user wants to sign up.  |
 | Postcondition  | New user signed up and has a profile.  |
-| Basic Flow  | ... |
+| Basic Flow  | 1. User selects to create a new user<br>2. New user credentials are filled in by user<br>3. User opts to be a TR or a TP<br>4. The user is added to the system |
 
 
 ## 3.2. Edit Profile
@@ -21,7 +21,7 @@
 | Trigger | User chooses 'Edit' option. |
 | Precondition  | User knows what information they want to change. |
 | Postcondition  | User's contact information changes are saved.  |
-| Basic Flow  | ...  |
+| Basic Flow  | 1. User selects 'Edit' on their account<br>2. User makes changes as desired<br>3. User submits the changes by clicking 'Submit'<br>4. Changes are saved and reflected by the app |
 
 ## 3.3. Retrieve User Information
 | Title  | Description |
@@ -33,4 +33,4 @@
 | Trigger | User clicks on a displayed username. |
 | Precondition  | User wants to see the contact information of another user.  |
 | Postcondition  | User is shown contact information of a user.  |
-| Basic Flow  | ...  |
+| Basic Flow  | 1. User clicks the username of another displayed user<br>2. The displayed user's profile is shown with contact information  |
