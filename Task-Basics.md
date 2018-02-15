@@ -45,11 +45,12 @@
 
 |||
 | ---------------- | ---------------- |
-| Name | Content Cell  |
+| Name | TR_DeleteTask  |
 | User Story  | [US 01.04.01](../wiki/User-Stories#us-010401) |
-| Participating Actors | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger | Content Cell  |
-| Precondition  | Content Cell  |
-| Postcondition  | Content Cell  |
-| Basic Flow  | Content Cell  |
+| Participating Actors | Task requester |
+| Goal  | Remove a task from circulation that is under TR's management  |
+| Trigger | TR selects a task to delete from the list of tasks under their care  |
+| Precondition  | There are tasks to delete; TR knows which one to delete  |
+| Postcondition  | The task is removed and data is updated to reflect this; app no longer shows task |
+| Basic Flow  | 1. User selects task to delete<br>2. Confirmation request shows<br>3. If user picks yes, the task in question is deleted<br>4. Application updates to reflect this change  |
+| Exceptions  | 1.4.00 - No tasks to show<br>1.4.01 - Connectivity lost, cannot sync changes |
