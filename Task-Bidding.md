@@ -6,10 +6,10 @@
 | User Story  | [US05.01.01](../wiki/User-Stories#us-050101) |
 | Participating Actors | Task Provider |
 | Goal  | Make a bid on a task |
-| Trigger | Task Provider chooses the 'bid' option. |
+| Trigger | Task Provider selects a task and chooses the 'bid' option. |
 | Precondition  | Task Provider knows what task they wish to bid on. |
 | Postcondition  | Task Provider has placed bid on a task. |
-| Basic Flow  | ... |
+| Basic Flow  | 1. TP is provided a list of open tasks<br>2. TP selects a task they would like to bid for<br>3. TP makes a bid<br>4. System updates with new information|
 
 ## 5.2. View List of Requested and Bid On Tasks
 | Title  | Description |
@@ -17,11 +17,11 @@
 | Name | ViewListOfRequestedAndBiddedTasks |
 | User Story  | [US05.02.01](../wiki/User-Stories#us-050201) |
 | Participating Actors | Task Provider |
-| Goal  | Task provider is shown a list of requested or bidder on tasks with associated information. |
+| Goal  | Task provider is shown a list of requested or bidders on tasks with associated information. |
 | Trigger | User selects 'View Tasks' option. |
 | Precondition  | User wishes to view a list of their requested and bid upon tasks. |
 | Postcondition  | User is shown of their requested and bid upon tasks. |
-| Basic Flow  | ... |
+| Basic Flow  | 1. User selects to view tasks<br>2. A list of tasks is shown, which can be filtered by status<br>3. The user selects Requested/Bidded Status filter<br>4. All tasks with requested/bidded are displayed by the system |
 
 ## 5.3. Notified of Bid on Requested Task
 | Title  | Description |
@@ -31,9 +31,9 @@
 | Participating Actors | Task Requester, Task Provider. |
 | Goal  | Task requester is notified when a bid is made on their task. |
 | Trigger | Task Provider makes a bid on the Task Requester's task. |
-| Precondition  | Task Provider makes a bit on the task requester's task. |
+| Precondition  | Task requester has listed a task; Task Provider makes a bid on the task requester's task. |
 | Postcondition  | Task Requester is notified that their task has been bid on. |
-| Basic Flow  | ... |
+| Basic Flow  | 1. TP bids on a task listed by the TR<br>2. TR gets a notification that their task has been bid on<br>3. System offers to take them to the task information |
 
 ## 5.4. Requestor View Requested Tasks With Bids
 | Title  | Description |
