@@ -1,5 +1,5 @@
 [User Stories](../wiki/User-Stories)  
-[Glossary](../wiki/Glossary)  
+[Glossary and Information Sources](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
 [Storyboard](../wiki/Storyboard)
 
