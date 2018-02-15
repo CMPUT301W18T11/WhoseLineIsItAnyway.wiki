@@ -39,7 +39,7 @@
 | Precondition  | There are tasks to edit; TR knows they edits they wish to make |
 | Postcondition  | Task is changed accordingly, application updates to reflect this  |
 | Basic Flow  | 1. User selects task to edit<br>2. New window shows<br>3. Application displays editable task details<br>4. User makes changes to task as desired<br>4. Application updates task to reflect changes  |
-| Exceptions  | 1.3.00 - No tasks to show<br>1.3.01 - Connectivity lost, cannot sync new tasks<br>1.3.02 - Invalid input in editable field for task  |
+| Exceptions  | **1.3.00 - No tasks to show**<br>1. System prompts user that no tasks are available to edit<br>**1.3.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later<br>**1.3.02 - Invalid input in editable field for task**<br>1. User is prompted to fix input<br>2. User fixes input<br>3. System saves edit and updates to reflect this  |
 
 ## 1.4. Delete Task
 
@@ -53,4 +53,4 @@
 | Precondition  | There are tasks to delete; TR knows which one to delete  |
 | Postcondition  | The task is removed and data is updated to reflect this; app no longer shows task |
 | Basic Flow  | 1. User selects task to delete<br>2. Confirmation request shows<br>3. If user picks yes, the task in question is deleted<br>4. Application updates to reflect this change  |
-| Exceptions  | 1.4.00 - No tasks to show<br>1.4.01 - Connectivity lost, cannot sync changes |
+| Exceptions  | **1.4.00 - No tasks to show**<br>1. System prompts user that no tasks are available to delete<br>**1.4.01 - Connectivity lost, cannot sync changes**<br>1. If task is available offline, user is informed it will synchronize changes after connectivity restored |
