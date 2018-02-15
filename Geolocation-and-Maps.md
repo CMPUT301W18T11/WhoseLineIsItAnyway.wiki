@@ -14,7 +14,6 @@
 
 ## 10.2. View Task Geo Location
 ### User Story
-As a task requester or provider, I want to view any geo location for a task, on a map.
 |||
 | ---------------- | ---------------- |
 | Name | ViewTaskGeolocation  |
