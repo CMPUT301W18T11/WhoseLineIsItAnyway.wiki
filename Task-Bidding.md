@@ -42,10 +42,10 @@
 | User Story  | [US05.04.01](../wiki/User-Stories#us-050401) |
 | Participating Actors | Task Requestor |
 | Goal  | Task requestor is shown a list of tasks with status bidded. |
-| Trigger | Task Requestor |
+| Trigger | Task Requester filters tasks by status |
 | Precondition  | Task requestor wants to view a list of their tasks that have at least one bid |
 | Postcondition  | Task requestor is shown a list of their tasks with at least one bid |
-| Basic Flow  | ... |
+| Basic Flow  | 1. TR selects the appropriate filter for listed tasks<br>2. The list is updated by system to show only those tasks matching 'Requested' and 'Bidded' statuses<br>3. TR can select one to see further details or modify it |
 
 ## 5.5. View Bids On a Requested Task
 | Title  | Description |
@@ -55,9 +55,9 @@
 | Participating Actors | Task Requestor |
 | Goal  | Task requestor is shown the bids on a specific task. |
 | Trigger | Task requester chooses 'View Bids' option. |
-| Precondition  | Task requestor wants to see a list of bids on a specific task. |
-| Postcondition  | Task requestor is shown a list of bids on a specific task. |
-| Basic Flow  | ... |
+| Precondition  | Task requester wants to see a list of bids on a specific task. |
+| Postcondition  | Task requester is shown a list of bids on a specific task. |
+| Basic Flow  | 1. TR selects a requested task with bids from list<br>2. The task selected displays full summary including any bids placed on it  |
 
 ## 5.6. Accept Bid on Requested Task
 | Title  | Description |
@@ -69,7 +69,7 @@
 | Trigger | Task requestor selects 'Accept Bid' option. |
 | Precondition  | Task requestor knows which bid they would like to accept. |
 | Postcondition  | The bid is accepted. |
-| Basic Flow  | ... |
+| Basic Flow  | 1. TR selects the task they wish to accept a bid for<br>2. The task summary displays<br>3. The TR is given an option to accept a bid on the task shown<br>4. TR selects bid; system updates to reflect information |
 
 ## 5.7. Decline a Bid On a Requested Task
 | Title  | Description |
@@ -81,4 +81,4 @@
 | Trigger | Task requestor selects 'Decline Bid' |
 | Precondition  | Task requestor knows that they want to decline a bid on a task. |
 | Postcondition  | The bid on the task is declined. |
-| Basic Flow  | ... |
+| Basic Flow  | 1. On a selected task, the TR selects a bid on the task<br>2. The TR selects 'Decline bid'<br>3. Submitted bid is dropped, system updates to reflect information |
