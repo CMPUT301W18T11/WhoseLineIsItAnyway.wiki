@@ -3,7 +3,7 @@
 
 |||
 | ---------------- | ---------------- |
-| Name | AddTask  |
+| Name | TR_AddTask  |
 | User Story  | [US 01.01.01](../wiki/User-Stories#us-010101) |
 | Participating Actors | Task Requester |
 | Goal  | Task Requester adds a task to tasks list|
