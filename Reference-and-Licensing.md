@@ -1,6 +1,6 @@
 ### LICENSING AND COPYRIGHT INFORMATION<br>
-**(C) Copyright Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha (2018)**
-<br>
+**Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha**
+<br>(C) Copyright 2018
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
