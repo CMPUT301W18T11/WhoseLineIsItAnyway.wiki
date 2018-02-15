@@ -4,7 +4,7 @@
 |||
 | ---------------- | ---------------- |
 | Name | TR_AddGeoLocationToTask  |
-| User Story  | US.10.01.01 |
+| User Story  | [US.10.01.01](../wiki/User-Stories#us-100101) |
 | Participating Actors | Task Requester |
 | Goal  | Task Requester is able to specify task location on a map on the AddTask(US02.01.01) or EditTask(US 01.03.01) screen|
 | Trigger | Task Requester clicks on "Add Location" button on the AddTask or EditTask screen.|
@@ -17,7 +17,7 @@
 |||
 | ---------------- | ---------------- |
 | Name | ViewTaskGeolocation  |
-| User Story  | US.10.02.01 |
+| User Story  | [US.10.02.01](../wiki/User-Stories#us-100201) |
 | Participating Actors | Task Requester, Task Provider |
 | Goal  | User is able to view the location of a task(on a map) from the Task Details page|
 | Trigger | Task Requester clicks on "View Location" button on the ViewTask screen.|
