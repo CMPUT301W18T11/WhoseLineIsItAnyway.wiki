@@ -17,14 +17,15 @@
 
 |||
 | ---------------- | ---------------- |
-| Name | Content Cell  |
+| Name | TR_ViewTaskMiniSummary |
 | User Story  | [US 01.02.01](../wiki/User-Stories#us-010201) |
-| Participating Actors | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger | Content Cell  |
-| Precondition  | Content Cell  |
-| Postcondition  | Content Cell  |
+| Participating Actors | Task requester  |
+| Goal  | Show the TR all current tasks they have created or need to manage with a small summary including: list of tasks; their titles; their statuses  |
+| Trigger | Main landing of application is started |
+| Precondition  | There are tasks for this user to be shown |
+| Postcondition  | A list of tasks with status and titles is shown to the user  |
 | Basic Flow  | Content Cell  |
+| Exceptions  | 1.2.00 - No tasks to show<br>1.2.01 - Connectivity lost, cannot sync new tasks  |
 
 ## 1.3. Edit Task
 
