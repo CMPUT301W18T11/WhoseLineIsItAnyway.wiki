@@ -25,7 +25,7 @@
 | Precondition  | There are tasks for this user to be shown |
 | Postcondition  | A list of tasks with status and titles is shown to the user  |
 | Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
-| Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later  |
+| Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
 
 ## 1.3. Edit Task
 
