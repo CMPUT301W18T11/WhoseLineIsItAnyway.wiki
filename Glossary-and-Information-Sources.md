@@ -5,7 +5,7 @@
 **Task Provider**: user who has bidded to perform a task listed by a requester. May be abbreviated as **provider** or **TP**<br>
 **Task Requester**: user who has a task they wish to outsource, which will be bidded on by task providers. May be abbreviated as **requester** or **TR**<br>
 <br>
-## LICENSING INFORMATION ##<br>
+## LICENSING INFORMATION<br>
 Copyright(c) Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha (2018)<br>
 Licensed under Apache 2.0:
 
