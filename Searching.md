@@ -1,7 +1,6 @@
 # Task Basics
 ## 4.1 Search Incomplete Tasks by Keywords
 
-|||
 | ------------- | ------------- |
 | Name | SearchIncompleteTasksByDescriptionKeywords  |
 | User Story  | [US 04.01.01](../wiki/User-Stories#us-040101) |
@@ -16,7 +15,6 @@
 
 ## 4.2 | Return Search Query Results with Details
 
-|||
 | ------------- | ------------- |
 | Name | ReturnResultsWithDetails  |
 | User Story  | [US 04.02.01](../wiki/User-Stories#us-040201) |
