@@ -24,21 +24,22 @@
 | Trigger | Main landing of application is started |
 | Precondition  | There are tasks for this user to be shown |
 | Postcondition  | A list of tasks with status and titles is shown to the user  |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
 | Exceptions  | 1.2.00 - No tasks to show<br>1.2.01 - Connectivity lost, cannot sync new tasks  |
 
 ## 1.3. Edit Task
 
 |||
 | ---------------- | ---------------- |
-| Name | Content Cell  |
+| Name | TR_EditTask  |
 | User Story  | [US 01.03.01](../wiki/User-Stories#us-010301) |
-| Participating Actors | Content Cell  |
-| Goal  | Content Cell  |
-| Trigger | Content Cell  |
-| Precondition  | Content Cell  |
-| Postcondition  | Content Cell  |
-| Basic Flow  | Content Cell  |
+| Participating Actors | Task requester |
+| Goal  | Edit details for any tasks under TR's management  |
+| Trigger | TR selects a task to edit from list of their tasks  |
+| Precondition  | There are tasks to edit; TR knows they edits they wish to make |
+| Postcondition  | Task is changed accordingly, application updates to reflect this  |
+| Basic Flow  | 1. User selects task to edit<br>2. New window shows<br>3. Application displays editable task details<br>4. User makes changes to task as desired<br>4. Application updates task to reflect changes  |
+| Exceptions  | 1.3.00 - No tasks to show<br>1.3.01 - Connectivity lost, cannot sync new tasks<br>1.3.02 - Invalid input in editable field for task  |
 
 ## 1.4. Delete Task
 
