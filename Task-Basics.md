@@ -11,7 +11,7 @@
 | Precondition  | Task Requester has a title and description for the task |
 | Postcondition  | A new task is added to Task Requester's tasks list, with initial status: requested |
 | Basic Flow  | 1. System prompts Task Requester to enter task title and description.<br> 2. Task Requester enters task title and description.<br> 3. System adds the task to Task Requester's tasks list. |
-| Exceptions  | 1.1.00 - The task to add is a duplicate<br>1.1.01 - Task incorrectly filled out  |
+| Exceptions  | **1.1.00 - The task to add is a duplicate**<br>1. System informs user of duplicate<br>2. User cancels or changes the entry to save<br>**1.1.01 - Task incorrectly filled out**<br>1. User is prompted with options to fix input<br>2. User fixes input<br>3. The task is saved  |
 
 ## 1.2. View Tasks
 
@@ -25,7 +25,7 @@
 | Precondition  | There are tasks for this user to be shown |
 | Postcondition  | A list of tasks with status and titles is shown to the user  |
 | Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
-| Exceptions  | 1.2.00 - No tasks to show<br>1.2.01 - Connectivity lost, cannot sync new tasks  |
+| Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later  |
 
 ## 1.3. Edit Task
 
