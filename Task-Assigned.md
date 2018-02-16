@@ -1,7 +1,6 @@
 # Task Assigned
 ## 6.1 Provider Display Assigned Task Summary
-
-|||
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | ProviderShowAssignedWithProperties |
 | User Story  | [US 06.01.01](../wiki/User-Stories#us-060101) |
@@ -11,12 +10,9 @@
 | Precondition  | There are tasks assigned to the provider for them to view |
 | Postcondition  | Show the detailed summary of the selected task to user |
 | Basic Flow  | 1. Provider selects a task from the mini summary<br>2. A new window shows<br>3. The system displays the full summary of the task to the user |
-<br>
-
 
 ## 6.2 Requester Display Assigned Task Summary
-
-|||
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name |  RequesterShowAssignedWithProperties |
 | User Story  | [US 06.02.01](../wiki/User-Stories#us-060201) |
