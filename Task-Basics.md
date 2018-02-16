@@ -1,7 +1,6 @@
 # Task Basics
 ## 1.1. Add Task
-
-|||
+| **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_AddTask  |
 | User Story  | [US 01.01.01](../wiki/User-Stories#us-010101) |
@@ -14,8 +13,7 @@
 | Exceptions  | **1.1.00 - The task to add is a duplicate**<br>1. System informs user of duplicate<br>2. User cancels or changes the entry to save<br>**1.1.01 - Task incorrectly filled out**<br>1. User is prompted with options to fix input<br>2. User fixes input<br>3. The task is saved  |
 
 ## 1.2. View Tasks
-
-|||
+| **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_ViewTaskMiniSummary |
 | User Story  | [US 01.02.01](../wiki/User-Stories#us-010201) |
@@ -28,8 +26,7 @@
 | Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
 
 ## 1.3. Edit Task
-
-|||
+| **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_EditTask  |
 | User Story  | [US 01.03.01](../wiki/User-Stories#us-010301) |
@@ -42,8 +39,7 @@
 | Exceptions  | **1.3.00 - No tasks to show**<br>1. System prompts user that no tasks are available to edit<br>**1.3.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later<br>**1.3.02 - Invalid input in editable field for task**<br>1. User is prompted to fix input<br>2. User fixes input<br>3. System saves edit and updates to reflect this  |
 
 ## 1.4. Delete Task
-
-|||
+| **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_DeleteTask  |
 | User Story  | [US 01.04.01](../wiki/User-Stories#us-010401) |
