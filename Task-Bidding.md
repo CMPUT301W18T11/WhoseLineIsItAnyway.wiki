@@ -83,4 +83,4 @@
 | Precondition  | Task requestor knows that they want to decline a bid on a task. |
 | Postcondition  | The bid on the task is declined. |
 | Basic Flow  | 1. On a selected task, the TR selects a bid on the task<br>2. The TR selects 'Decline bid'<br>3. Submitted bid is dropped, system updates to reflect information |
-| Exceptions | **5.7.00 - Task Already Done** <br>1. User is notified that they cannot decline a task that has already been completed |
+| Exceptions | **5.7.00 - Task Already Done** <br>1. TR is notified that they cannot decline a task that has already been completed |
