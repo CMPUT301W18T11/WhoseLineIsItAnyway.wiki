@@ -2,7 +2,6 @@
 | **Title** | **Description** |
 | ------------- | ------------- |
 | Name | BidOnTask |
-| User Story  | [US05.01.01](../wiki/User-Stories#us-050101) |
 | Participating Actors | Task Provider |
 | Goal  | Make a bid on a task |
 | Trigger | Task Provider selects a task and chooses the 'bid' option. |
@@ -10,6 +9,7 @@
 | Postcondition  | Task Provider has placed bid on a task. |
 | Basic Flow  | 1. TP is provided a list of open tasks<br>2. TP selects a task they would like to bid for<br>3. TP makes a bid<br>4. System updates with new information|
 | Exceptions | **5.1.00 - Invalid Bid Amount**<br> 1. TP is prompted that the value they entered for the bid is invalid. <br>2. TP fixes their bid |
+| Related&nbsp;Artifacts | [US05.01.01](../wiki/User-Stories#us-050101) |
 
 ## 5.2. View List of Requested and Bid On Tasks
 | **Title** | **Description** |
@@ -22,6 +22,7 @@
 | Precondition  | User wishes to view a list of their requested and bid upon tasks. |
 | Postcondition  | User is shown of their requested and bid upon tasks. |
 | Basic Flow  | 1. TP selects to view tasks<br>2. A list of tasks is shown, which can be filtered by status<br>3. The TP selects Requested/Bidded Status filter<br>4. All tasks with requested/bidded are displayed by the system |
+| Related&nbsp;Artifacts |  |
 
 ## 5.3. Notified of Bid on Requested Task
 | **Title** | **Description** |
@@ -34,6 +35,7 @@
 | Precondition  | Task requester has listed a task; Task Provider makes a bid on the task requester's task. |
 | Postcondition  | Task Requester is notified that their task has been bid on. |
 | Basic Flow  | 1. TP bids on a task listed by the TR<br>2. TR gets a notification that their task has been bid on<br>3. System offers to take them to the task information |
+| Related&nbsp;Artifacts |  |
 
 ## 5.4. Requestor View Requested Tasks With Bids
 | **Title** | **Description** |
@@ -46,6 +48,7 @@
 | Precondition  | Task requestor wants to view a list of their tasks that have at least one bid |
 | Postcondition  | Task requestor is shown a list of their tasks with at least one bid |
 | Basic Flow  | 1. TR selects the appropriate filter for listed tasks<br>2. The list is updated by system to show only those tasks matching 'Requested' and 'Bidded' statuses<br>3. TR can select one to see further details or modify it |
+| Related&nbsp;Artifacts |  |
 
 ## 5.5. View Bids On a Requested Task
 | **Title** | **Description** |
@@ -58,6 +61,7 @@
 | Precondition  | Task requester wants to see a list of bids on a specific task. |
 | Postcondition  | Task requester is shown a list of bids on a specific task. |
 | Basic Flow  | 1. TR selects a requested task with bids from list<br>2. The task selected displays full summary including any bids placed on it  |
+| Related&nbsp;Artifacts |  |
 
 ## 5.6. Accept Bid on Requested Task
 | **Title** | **Description** |
@@ -71,6 +75,7 @@
 | Postcondition  | The bid is accepted. |
 | Basic Flow  | 1. TR selects the task they wish to accept a bid for<br>2. The task summary displays<br>3. The TR is given an option to accept a bid on the task shown<br>4. TR selects bid; system updates to reflect information |
 | Exceptions | **5.6.00 - Task Already Accepted**<br>1. TR is notified that the a bid has already been accepted for the task |
+| Related&nbsp;Artifacts |  |
 
 ## 5.7. Decline a Bid On a Requested Task
 | **Title** | **Description** |
@@ -84,3 +89,4 @@
 | Postcondition  | The bid on the task is declined. |
 | Basic Flow  | 1. On a selected task, the TR selects a bid on the task<br>2. The TR selects 'Decline bid'<br>3. Submitted bid is dropped, system updates to reflect information |
 | Exceptions | **5.7.00 - Task Already Done** <br>1. TR is notified that they cannot decline a task that has already been completed |
+| Related&nbsp;Artifacts |  |
