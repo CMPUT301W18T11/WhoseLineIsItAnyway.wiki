@@ -4,7 +4,7 @@
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
 [Storyboard](../wiki/Storyboard)  
-[Reference and Licensing](../wiki/Reference-and-Licensing)
+[Course Information and Licensing](../wiki/Course-Information-and-Licensing)
 
 **Requirements Specification**
 1. [Task Basics](../wiki/Task-Basics)
