@@ -2,7 +2,7 @@
 ## 1.1.1. Add Task
 | Title | Description |
 | ----- | ----------- |
-| Name | TR_AddTask |
+| Name | AddTask |
 | User Story  | [US 01.01.01](../wiki/User-Stories#us-010101) |
 | Participating&nbsp;Actors | Task Requester |
 | Goal | Task Requester adds a new task to his or her list of tasks |
@@ -10,20 +10,20 @@
 | Precondition | Task Requester has a title and description for the task to be added |
 | Postcondition | A task is added to Task Requester's list of tasks with the inputted title and description and its status set to "requested" |
 | Basic Flow | <ol><li>System prompts Task Requester to enter the task's title and description</li><li>Task Requester enters the task's title and description</li><li>System adds the task to Task Requester's list of tasks</li></ol> |
-| Exceptions | <ul><li>**(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<br>&emsp;**1.** System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;**2.** User cancels or changes the input and resubmits, and System re-evaluates the input</li><li>**(1.1.1.01)** One or more inputted parameters are invalid<br>&emsp;**1.** System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;**2.** Task Requester fixes the input<br>&emsp;**3.** The task is added to Task Requester's list of tasks</li></ul> |
+| Exceptions | <ul><li>**(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists</li><li>System prompts Task Requester to fix the input</li><li>Task Requester cancels or changes the input and resubmits, and System re-evaluates the input</li></ol></li><li>**(1.1.1.01)** One or more inputted parameters are invalid<ol><li>System informs Task Requester the input is invalid</li><li>System prompts Task Requester to fix the input</li><li>Task Requester fixes the input</li><li>System adds the task too Task Requester's list of tasks</li></ol></li></ul> |
 
 ## 1.2.1. View Tasks
 | **Title** | **Description** |
 | ---------------- | ---------------- |
-| Name | TR_ViewTaskMiniSummary |
+| Name | ViewTasks |
 | User Story  | [US 01.02.01](../wiki/User-Stories#us-010201) |
-| Participating Actors | Task requester  |
-| Goal  | Show the TR all current tasks they have created or need to manage with a small summary including: list of tasks; their titles; their statuses  |
-| Trigger | Main landing of application is started |
-| Precondition  | There are tasks for this user to be shown |
-| Postcondition  | A list of tasks with status and titles is shown to the user  |
-| Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
-| Exceptions  | **1.2.1.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
+| Participating Actors | Task Requester  |
+| Goal  | Display the title and status of each task owned by Task Requester |
+| Trigger | Task Requester navigates to the application's home screen |
+| Precondition  | Task Requester's list of tasks is not empty |
+| Postcondition  | The title and status of each task owned by Task Requester are displayed |
+| Basic Flow  | <ol><li>Task Requester navigates to the application's main page</li><li>Task Requester's list of tasks is displayed |
+| Exceptions  | <ul><li>**(1.2.1.00)** Task Requester has no tasks to display<ol><li>System informs Task Requester he or she has no tasks to view</li></ol></li><li>**(1.2.01)** A server connection cannot be established<ol><li>System informs Task Requester his or her list of tasks will be made available the next time server connection is established</li></ol></li></ul> |
 
 ## 1.3.1. Edit Task
 | **Title** | **Description** |
