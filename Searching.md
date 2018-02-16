@@ -1,4 +1,3 @@
-# Task Basics
 ## 4.1 Search Incomplete Tasks by Keywords
 | **Title** | **Description** |
 | ------------- | ------------- |
