@@ -9,7 +9,7 @@
 | Precondition  | Task Provider knows what task they wish to bid on. |
 | Postcondition  | Task Provider has placed bid on a task. |
 | Basic Flow  | 1. TP is provided a list of open tasks<br>2. TP selects a task they would like to bid for<br>3. TP makes a bid<br>4. System updates with new information|
-| Exceptions | **5.1.00 - Invalid Bid Amount**<br> 1. User is prompted that the value they entered for the bid is invalid. <br>2. User fixes their bid |
+| Exceptions | **5.1.00 - Invalid Bid Amount**<br> 1. TP is prompted that the value they entered for the bid is invalid. <br>2. TP fixes their bid |
 
 ## 5.2. View List of Requested and Bid On Tasks
 | **Title** | **Description** |
@@ -21,7 +21,7 @@
 | Trigger | User selects 'View Tasks' option. |
 | Precondition  | User wishes to view a list of their requested and bid upon tasks. |
 | Postcondition  | User is shown of their requested and bid upon tasks. |
-| Basic Flow  | 1. User selects to view tasks<br>2. A list of tasks is shown, which can be filtered by status<br>3. The user selects Requested/Bidded Status filter<br>4. All tasks with requested/bidded are displayed by the system |
+| Basic Flow  | 1. TP selects to view tasks<br>2. A list of tasks is shown, which can be filtered by status<br>3. The TP selects Requested/Bidded Status filter<br>4. All tasks with requested/bidded are displayed by the system |
 
 ## 5.3. Notified of Bid on Requested Task
 | **Title** | **Description** |
