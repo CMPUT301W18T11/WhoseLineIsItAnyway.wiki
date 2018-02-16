@@ -36,3 +36,4 @@
 | Precondition  | User wants to see the contact information of another user.  |
 | Postcondition  | User is shown contact information of a user.  |
 | Basic Flow  | 1. User clicks the username of another displayed user<br>2. The displayed user's profile is shown with contact information  |
+Exceptions | **3.3.00 - No connectivity**<br>1. System informs user that profile information is currently not available |
