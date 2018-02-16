@@ -1,6 +1,6 @@
 ## First Half -- Ends Monday, 19 March 2018, 4:00 PM
 
-### Mile Stone 1 -- March 5
+### Milestone 1 -- March 5
 **Description:** Task Requestor is able to add new tasks, view, edit, and delete their tasks.
 
 **Deliverables:**
@@ -17,7 +17,7 @@
 * US 01.04.01
 * US 08.01.01
 
-### Mile Stone 2 -- March 12
+### Milestone 2 -- March 12
 **Description:** Allow Task Provider to view and bid on tasks.
 
 **Deliverables:**
@@ -32,7 +32,7 @@
 * US 05.06.01
 * US 05.07.01
 
-### Mile Stone 3 -- March 19
+### Milestone 3 -- March 19
 **Description:** List of assigned tasks can be viewed. Tasks can be marked as completed.
 
 **Deliverables:**
@@ -46,7 +46,7 @@
 
 ***
 ## Second Half -- Ends Monday, 9 April 2018, 4:00 PM
-### Mile Stone 4 -- March 26
+### Milestone 4 -- March 26
 **Description:** Location functionality is implemented.
 
 **Deliverables:** 
@@ -54,14 +54,14 @@
 * US 10.02.01
 * US 10.03.01
 
-### Mile Stone 5 -- April 2
+### Milestone 5 -- April 2
 **Description:** Tasks can be searched and filtered.
 
 **Deliverables:**
 * US 04.01.01
 * US 04.02.01
 
-### Mile Stone 6 -- April 9
+### Milestone 6 -- April 9
 **Description:** Tasks can have photos
 
 **Deliverables:**
