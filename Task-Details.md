@@ -1,4 +1,3 @@
-# Task Details
 ## 2.1.1. View Task
 | Title | Description  |
 | :---- | :----------- |
