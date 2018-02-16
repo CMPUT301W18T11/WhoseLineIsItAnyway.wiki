@@ -1,39 +1,38 @@
-## 3.1. Display Profile
+## 3.1.1. Create User
 | Title  | Description |
 | ------------- | ------------- |
-| Name | DisplayProfile |
-| User Story  | [US03.01.01](../wiki/User-Stories#us-030101) |
-| Participating Actors | User |
-| Goal  | User has a profile with username and contact information. |
+| Name | CreateUser |
+| Participating&nbsp;Actors | User |
+| Goal | To provide User with a profile consisting of a unique username and contact information. |
 | Trigger | Create a new user. |
-| Precondition  | New user wants to sign up.  |
-| Postcondition  | New user signed up and has a profile.  |
-| Basic Flow  | 1. User selects to create a new user<br>2. New user credentials are filled in by user<br>3. User opts to be a TR or a TP<br>4. The user is added to the system |
-| Exceptions  | **3.1.00 - The username already exists**<br>1. System informs user that the username already exists<br>2. User picks a different username<br>**3.1.01 - Missing information**<br>1. User is prompted with options to fill in missing information<br>2. User adds missing information<br>**3.1.02 - Invalid information**<br> 1. User is prompted with options to fix information<br>2. User fixes missing information |
+| Precondition | User wants to use the application. |
+| Postcondition | User has a profile and is able to use the application as a result. |
+| Basic&nbsp;Flow | <ol><li>User selects to create an account.</li><li>User enters a unique username and contact information.</li><li>System creates an account for User.</li></ol> |
+| Exceptions | **(3.1.1.00)** The chosen username is already in use:<ol><li>System informs User the chosen username is taken.</li><li>System prompts User to input a different username.</li><li>User inputs different username.</li></ol>**(3.1.1.01)** Required information is missing:<ol><li>System prompts User to fill in missing required information.</li><li>User fills in missing information.</li></ol>**(3.1.1.02)** Inputted information is invalid:<ol><li>System prompts User to fix inputted information.</li><li>User fixes inputted information.</li></ol> |
+| Related&nbsp;Artifacts | [US03.01.01](../wiki/User-Stories#us-030101) |
 
-
-## 3.2. Edit Profile
+## 3.2.1. Edit User Profile
 | Title  | Description |
-| ------------- | ------------- |
-| Name | EditProfile  |
-| User Story  | [US03.02.01](../wiki/User-Stories#us-030201) |
-| Participating Actors | User |
-| Goal  | User edits contact information in their page. |
-| Trigger | User chooses 'Edit' option. |
-| Precondition  | User knows what information they want to change. |
-| Postcondition  | User's contact information changes are saved.  |
-| Basic Flow  | 1. User selects 'Edit' on their account<br>2. User makes changes as desired<br>3. User submits the changes by clicking 'Submit'<br>4. Changes are saved and reflected by the app |
-| Exceptions  | **3.2.00 - Missing information**<br>1. User is prompted with options to fill in missing information<br>2. User adds missing information<br>**3.2.01 - Invalid information**<br> 1. User is prompted with options to fix information<br>2. User fixes missing information  |
+| :----- | :---------- |
+| Name | EditUserProfile |
+| Participating&nbsp;Actors | User |
+| Goal | To update information about oneself. |
+| Trigger | User clicks "Edit" button on his or her own profile details screen. |
+| Precondition | User has changes to make. |
+| Postcondition | User's profile is updated to reflect the changes made. |
+| Basic&nbsp;Flow | <ol><li>User clicks "Edit" button on his or her own profile details screen.</li><li>System displays edit profile screen with User's current details.</li><li>User makes changes as desired</li><li>User clicks the "Save" button</li><li>System updates User's details and returns to User's profile details screen.</li> |
+| Exceptions | **(3.2.1.00)** Required information is missing:<ol><li>System prompts User to fill in missing required information.</li><li>User fills in missing information.</li></ol>**(3.2.1.01)** Inputted information is invalid:<ol><li>System prompts User to fix inputted information.</li><li>User fixes inputted information.</li></ol> |
+| Related&nbsp;Artifacts | [US03.02.01](../wiki/User-Stories#us-030201) |
 
-## 3.3. Retrieve User Information
+## 3.3.1. View User Profile
 | Title  | Description |
-| ------------- | ------------- |
-| Name | RetrieveUserInformation  |
-| User Story  | [US03.03.01](../wiki/User-Stories#us-030301)  |
-| Participating Actors | User  |
-| Goal  | View contact information of a user.  |
-| Trigger | User clicks on a displayed username. |
-| Precondition  | User wants to see the contact information of another user.  |
-| Postcondition  | User is shown contact information of a user.  |
-| Basic Flow  | 1. User clicks the username of another displayed user<br>2. The displayed user's profile is shown with contact information  |
-Exceptions | **3.3.00 - No connectivity**<br>1. System informs user that profile information is currently not available |
+| :----- | :---------- |
+| Name | ViewUserProfile |
+| Participating&nbsp;Actors | User |
+| Goal | To display details about a given user. |
+| Trigger | Click on a displayed username or a "View Your Profile" button. |
+| Precondition | The user exists. |
+| Postcondition | Details about the selected user are displayed.  |
+| Basic&nbsp;Flow | <ol><li>User clicks on a displayed username or the "View Your Profile" button.</li><li>System displays the profile details screen for the relevant user.</li></ol> |
+Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>System informs User his or her list of tasks will be made available the next time a server connection is established.</li></ol> |
+| Related&nbsp;Artifacts | [US03.03.01](../wiki/User-Stories#us-030301) |
