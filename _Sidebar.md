@@ -7,7 +7,7 @@
 [Course Information](../wiki/Course-Information)  
 [License](../wiki/License)
 
-## Requirements Specification
+## Use Cases
 1. [Task Basics](../wiki/Task-Basics)
 2. [Task Details](../wiki/Task-Details)
 3. [User Profile](../wiki/User-Profile)
