@@ -1,4 +1,3 @@
-# Task Bidding
 ## 5.1. Bid On a Task
 | **Title** | **Description** |
 | ------------- | ------------- |
