@@ -1,4 +1,3 @@
-# Task Done
 ## 7.1. Change Task Status to Done On Completion
 | Title                | Description  |
 | :------------------- | :----------- |
