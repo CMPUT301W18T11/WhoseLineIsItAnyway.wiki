@@ -1,2 +1,1 @@
-##Storyboard PNG:
-[Storyboard](../../Storyboard.png)
+[Storyboard PNG](../../Storyboard.png)
