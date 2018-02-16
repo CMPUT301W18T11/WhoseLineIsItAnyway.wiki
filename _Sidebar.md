@@ -3,9 +3,7 @@
 [User Stories](../wiki/User-Stories)  
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
-[Storyboard](../wiki/Storyboard)  
-[Course Information](../wiki/Course-Information)  
-[License](../wiki/License)
+[Storyboard](../wiki/Storyboard)
 
 ## Use Cases
 1. [Task Basics](../wiki/Task-Basics)
