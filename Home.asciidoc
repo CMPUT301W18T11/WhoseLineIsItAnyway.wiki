@@ -1,3 +1,5 @@
+/CMPUT301W18T11/WhoseLineIsItAnyway © 2018 Samuel Dolha, Ben Ha, Mark Griffith, Brad Ofrim, and Lucas Thalen.
+
 ## Contributors
 * Samuel Dolha (https://github.com/Sartaglo[Sartaglo])
 * Mark Griffith (https://githubc.com/markygriff[markygriff])
