@@ -8,7 +8,7 @@
 | Trigger | Task Requester clicks on "Add Location" button on the AddTask or EditTask screen.|
 | Precondition  | Task Requester knows their location.|
 | Postcondition  |On success the location gets added to the application’s map, and is viewable to other account holders.|
-| Basic Flow  | 1. User is a Task Requester.<br> 2. User navigates to Add Task or Edit Task page(for an existing task) from Main Landing page.<br> 3. User clicks on “Add Location” button. <br> 4. User either enters address or marks it on a popup map.<br> 5. User saves edits.|
+| Basic Flow  | 1. TR navigates to Add Task or Edit Task page(for an existing task) from Main Landing page.<br> 2. TR clicks on “Add Location” button. <br> 3. TR either enters address or marks it on a popup map.<br> 4. TR saves edits.|
 | Related&nbsp;Artifacts | [US.10.01.01](../wiki/User-Stories#us-100101) |
 
 ## 10.2. View Task Geo Location
@@ -33,5 +33,5 @@
 | Trigger | User selects 'Show nearby tasks' option |
 | Precondition  | User wishes to view nearby tasks |
 | Postcondition  | User is shown a map view with tasks marked on it |
-| Basic Flow  | 1. User selects show nearby tasks option <br> 2. System looks up tasks that are near to the user<br> 3. Map is displayed to the user. |
+| Basic Flow  | 1. TP selects show nearby tasks option <br> 2. System looks up tasks that are near to the TP <br> 3. Map is displayed to the user. |
 | Related&nbsp;Artifacts | [US.10.03.01](../wiki/User-Stories#us-100301) |
