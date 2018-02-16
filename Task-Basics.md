@@ -1,5 +1,5 @@
 # Task Basics
-## 1.1. Add Task
+## 1.1.1. Add Task
 | Title | Description |
 | ----- | ----------- |
 | Name | TR_AddTask |
@@ -9,10 +9,10 @@
 | Trigger | Task Requester clicks the "Add Task" button |
 | Precondition | Task Requester has a title and description for the task to be added |
 | Postcondition | A task is added to Task Requester's list of tasks with the appropriate title and description and its status being "requested" |
-| Basic Flow | 1. System prompts Task Requester to enter the task's title and description<br> 2. Task Requester enters the task's title and description<br>3. System adds the task to Task Requester's list of tasks |
-| Exceptions | **(1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks<br>&emsp;1. System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;2. User cancels or changes the input and resubmits, and System re-evaluates the input<br>**(1.1.01)** One or more inputted parameters are invalid<br>&emsp;1. System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;2. Task Requester fixes the input<br>&emsp;3. The task is added to Task Requester's list of tasks |
+| Basic Flow | **1.** System prompts Task Requester to enter the task's title and description<br>**2.** Task Requester enters the task's title and description<br>**3.** System adds the task to Task Requester's list of tasks |
+| Exceptions | **(1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks<br>&emsp;**1.** System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;**2.** User cancels or changes the input and resubmits, and System re-evaluates the input<br>**(1.1.01)** One or more inputted parameters are invalid<br>&emsp;**1.** System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;**2.** Task Requester fixes the input<br>&emsp;**3.** The task is added to Task Requester's list of tasks |
 
-## 1.2. View Tasks
+## 1.2.1. View Tasks
 | **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_ViewTaskMiniSummary |
@@ -25,7 +25,7 @@
 | Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
 | Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
 
-## 1.3. Edit Task
+## 1.3.1. Edit Task
 | **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_EditTask  |
@@ -38,7 +38,7 @@
 | Basic Flow  | 1. User selects task to edit<br>2. New window shows<br>3. Application displays editable task details<br>4. User makes changes to task as desired<br>4. Application updates task to reflect changes  |
 | Exceptions  | **1.3.00 - No tasks to show**<br>1. System prompts user that no tasks are available to edit<br>**1.3.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later<br>**1.3.02 - Invalid input in editable field for task**<br>1. User is prompted to fix input<br>2. User fixes input<br>3. System saves edit and updates to reflect this  |
 
-## 1.4. Delete Task
+## 1.4.1. Delete Task
 | **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_DeleteTask  |
