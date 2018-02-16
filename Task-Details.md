@@ -1,6 +1,6 @@
 ## 2.1.1. View Task
-| Title | Description  |
-| :---- | :----------- |
+| Title | Description |
+| :---- | :---------- |
 | Name | ViewTask |
 | Participating&nbsp;Actors | Task Requester or Task Provider |
 | Goal | To display a task's details: its title, description, status, and—if applicable—the lowest bid on it. |
