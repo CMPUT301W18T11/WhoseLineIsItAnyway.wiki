@@ -1,6 +1,6 @@
 ## 3.1.1. Create User
-| Title  | Description |
-| ------------- | ------------- |
+| Title | Description |
+| :---- | :---------- |
 | Name | CreateUser |
 | Participating&nbsp;Actors | User |
 | Goal | To provide User with a profile consisting of a unique username and contact information. |
@@ -12,8 +12,8 @@
 | Related&nbsp;Artifacts | [US03.01.01](../wiki/User-Stories#us-030101) |
 
 ## 3.2.1. Edit User Profile
-| Title  | Description |
-| :----- | :---------- |
+| Title | Description |
+| :---- | :---------- |
 | Name | EditUserProfile |
 | Participating&nbsp;Actors | User |
 | Goal | To update information about oneself. |
@@ -25,8 +25,8 @@
 | Related&nbsp;Artifacts | [US03.02.01](../wiki/User-Stories#us-030201) |
 
 ## 3.3.1. View User Profile
-| Title  | Description |
-| :----- | :---------- |
+| Title | Description |
+| :---- | :---------- |
 | Name | ViewUserProfile |
 | Participating&nbsp;Actors | User |
 | Goal | To display details about a given user. |
