@@ -1,1 +1,0 @@
-[CMPUT 301 - Introduction to Software Engineering](https://catalogue.ualberta.ca/Course/Details?subjectCode=CMPUT&catalog=301). Winter 2018, Lab H01.
