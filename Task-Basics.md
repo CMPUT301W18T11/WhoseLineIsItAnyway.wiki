@@ -10,7 +10,7 @@
 | Precondition | Task Requester has a title and description for the task to be added |
 | Postcondition | A task is added to Task Requester's list of tasks with the inputted title and description and its status set to "requested" |
 | Basic Flow | <ol><li>System prompts Task Requester to enter the task's title and description</li><li>Task Requester enters the task's title and description</li><li>System adds the task to Task Requester's list of tasks</li></ol> |
-| Exceptions | **(1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks<br>&emsp;**1.** System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;**2.** User cancels or changes the input and resubmits, and System re-evaluates the input<br>**(1.1.01)** One or more inputted parameters are invalid<br>&emsp;**1.** System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;**2.** Task Requester fixes the input<br>&emsp;**3.** The task is added to Task Requester's list of tasks |
+| Exceptions | **(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks<br>&emsp;**1.** System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;**2.** User cancels or changes the input and resubmits, and System re-evaluates the input<br>**(1.1.1.01)** One or more inputted parameters are invalid<br>&emsp;**1.** System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;**2.** Task Requester fixes the input<br>&emsp;**3.** The task is added to Task Requester's list of tasks |
 
 ## 1.2.1. View Tasks
 | **Title** | **Description** |
@@ -23,7 +23,7 @@
 | Precondition  | There are tasks for this user to be shown |
 | Postcondition  | A list of tasks with status and titles is shown to the user  |
 | Basic Flow  | 1. User loads application<br>2. List of tasks associated with the user is shown as a list  |
-| Exceptions  | **1.2.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
+| Exceptions  | **1.2.1.00 - No tasks to show**<br>1. System prompts user that no tasks are available to view<br>2. User can create new tasks or accept warning<br>**1.2.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user that tasks will be synchronized when connectivity restores  |
 
 ## 1.3.1. Edit Task
 | **Title** | **Description** |
@@ -36,7 +36,7 @@
 | Precondition  | There are tasks to edit; TR knows they edits they wish to make |
 | Postcondition  | Task is changed accordingly, application updates to reflect this  |
 | Basic Flow  | 1. User selects task to edit<br>2. New window shows<br>3. Application displays editable task details<br>4. User makes changes to task as desired<br>4. Application updates task to reflect changes  |
-| Exceptions  | **1.3.00 - No tasks to show**<br>1. System prompts user that no tasks are available to edit<br>**1.3.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later<br>**1.3.02 - Invalid input in editable field for task**<br>1. User is prompted to fix input<br>2. User fixes input<br>3. System saves edit and updates to reflect this  |
+| Exceptions  | **1.3.1.00 - No tasks to show**<br>1. System prompts user that no tasks are available to edit<br>**1.3.1.01 - Connectivity lost, cannot sync new tasks**<br>1. Application informs user to try again later<br>**1.3.1.02 - Invalid input in editable field for task**<br>1. User is prompted to fix input<br>2. User fixes input<br>3. System saves edit and updates to reflect this  |
 
 ## 1.4.1. Delete Task
 | **Title** | **Description** |
@@ -49,4 +49,4 @@
 | Precondition  | There are tasks to delete; TR knows which one to delete  |
 | Postcondition  | The task is removed and data is updated to reflect this; app no longer shows task |
 | Basic Flow  | 1. User selects task to delete<br>2. Confirmation request shows<br>3. If user picks yes, the task in question is deleted<br>4. Application updates to reflect this change  |
-| Exceptions  | **1.4.00 - No tasks to show**<br>1. System prompts user that no tasks are available to delete<br>**1.4.01 - Connectivity lost, cannot sync changes**<br>1. If task is available offline, user is informed it will synchronize changes after connectivity restored |
+| Exceptions  | **1.4.1.00 - No tasks to show**<br>1. System prompts user that no tasks are available to delete<br>**1.4.1.01 - Connectivity lost, cannot sync changes**<br>1. If task is available offline, user is informed it will synchronize changes after connectivity restored |
