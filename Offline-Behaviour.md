@@ -1,7 +1,6 @@
 # Offline behavior
 ## 8.1. Add Tasks Offline/Sync Tasks when Online
-
-|||
+| **Title** | **Description** |
 | ---------------- | ---------------- |
 | Name | TR_AddEditOffline  |
 | User Story  | [US 08.01.01](../wiki/User-Stories#us-080101) |
