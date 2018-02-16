@@ -10,6 +10,7 @@
 | Precondition  | Task Provider knows what task they wish to bid on. |
 | Postcondition  | Task Provider has placed bid on a task. |
 | Basic Flow  | 1. TP is provided a list of open tasks<br>2. TP selects a task they would like to bid for<br>3. TP makes a bid<br>4. System updates with new information|
+| Exceptions | **5.1.00 - Invalid Bid Amount**<br> 1. User is prompted that the value they entered for the bid is invalid. <br>2. User fixes their bid |
 
 ## 5.2. View List of Requested and Bid On Tasks
 | Title  | Description |
@@ -70,7 +71,7 @@
 | Precondition  | Task requestor knows which bid they would like to accept. |
 | Postcondition  | The bid is accepted. |
 | Basic Flow  | 1. TR selects the task they wish to accept a bid for<br>2. The task summary displays<br>3. The TR is given an option to accept a bid on the task shown<br>4. TR selects bid; system updates to reflect information |
-
+| Exceptions | **5.6.00 - Task Already Accepted**<br>1. TR is notified that the a bid has already been accepted for the task |
 ## 5.7. Decline a Bid On a Requested Task
 | Title  | Description |
 | ------------- | ------------- |
@@ -82,3 +83,4 @@
 | Precondition  | Task requestor knows that they want to decline a bid on a task. |
 | Postcondition  | The bid on the task is declined. |
 | Basic Flow  | 1. On a selected task, the TR selects a bid on the task<br>2. The TR selects 'Decline bid'<br>3. Submitted bid is dropped, system updates to reflect information |
+| Exceptions | **5.7.00 - Task Already Done** <br>1. User is notified that they cannot decline a task that has already been completed |
