@@ -1,2 +1,2 @@
 ##Storyboard PNG:
-[Storyboard](WhoseLineIsItAnyway/Storyboard.png)
+[Storyboard](../WhoseLineIsItAnyway/Storyboard.png)
