@@ -3,6 +3,12 @@
 ### US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
+### US 01.01.02
+As a task requester, I want the maximum length of the task title to be at least 30 characters.
+
+### US 01.01.03
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
+
 ### US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
@@ -47,7 +53,7 @@ As a task provider, I want search results to show each task with its task reques
 As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.
 
 ### US 05.02.01
-As a task provider, I want to view a list of tasks with status: requested or bidded, that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
+As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
 ### US 05.03.01
 As a task requester, I want to be notified of a bid on my tasks.
