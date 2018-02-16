@@ -1,4 +1,3 @@
-# Photographs
 ## 9.1. Attach Photo
 | Title  | Description |
 | ------------- | ------------- |
