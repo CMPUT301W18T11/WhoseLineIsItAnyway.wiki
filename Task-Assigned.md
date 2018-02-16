@@ -1,4 +1,3 @@
-# Task Assigned
 ## 6.1 Provider Display Assigned Task Summary
 | **Title** | **Description** |
 | ------------- | ------------- |
