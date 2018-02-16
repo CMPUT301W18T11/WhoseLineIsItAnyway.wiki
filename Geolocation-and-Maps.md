@@ -1,4 +1,3 @@
-# Geolocation and Maps
 ## 10.1. Add Geo Location to Task
 
 | **Title** | **Description** |
