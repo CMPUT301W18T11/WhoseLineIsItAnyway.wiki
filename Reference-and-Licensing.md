@@ -1,5 +1,5 @@
 ### COPYRIGHT INFORMATION<br>
-Introduction to Software Engineering - Main Project<br>
+Class Project 'WhoseLineIsItAnyway'<br>
 **Ben Ha, Brad Ofrim, Lucas Thalen, Mark Griffith, Nafee Khan, Samuel Dolha**
 <br>(C) Copyright 2018<br>
 
