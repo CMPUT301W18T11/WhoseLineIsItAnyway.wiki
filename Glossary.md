@@ -1,5 +1,3 @@
-### GLOSSARY<br>
-
 | Term | Definition |
 | ---: | :--------- |
 | assigned | A task status indicating the task has been delegated to the provider of the winning bid. |
