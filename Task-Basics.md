@@ -8,7 +8,7 @@
 | Goal | Task Requester adds a new task to his or her list of tasks |
 | Trigger | Task Requester clicks the "Add Task" button |
 | Precondition | Task Requester has a title and description for the task to be added |
-| Postcondition | A task is added to Task Requester's list of tasks with the appropriate title and description and its status set to "requested" |
+| Postcondition | A task is added to Task Requester's list of tasks with the inputted title and description and its status set to "requested" |
 | Basic Flow | **1.** System prompts Task Requester to enter the task's title and description<br>**2.** Task Requester enters the task's title and description<br>**3.** System adds the task to Task Requester's list of tasks |
 | Exceptions | **(1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks<br>&emsp;**1.** System prompts Task Requester to fix the input, informing him or her such a task already exists<br>&emsp;**2.** User cancels or changes the input and resubmits, and System re-evaluates the input<br>**(1.1.01)** One or more inputted parameters are invalid<br>&emsp;**1.** System prompts Task Requester to fix the input due to specific constraint violations<br>&emsp;**2.** Task Requester fixes the input<br>&emsp;**3.** The task is added to Task Requester's list of tasks |
 
