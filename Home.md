@@ -1,7 +1,7 @@
 ## Course Information
 
-https://catalogue.ualberta.ca/Course/Details?subjectCode=CMPUT&catalog=301[CMPUT 301 - Introduction to Software Engineering]. Winter 2018, Lab H01.
-*Supervisor:* Sina Dezfuli
+[CMPUT 301 - Introduction to Software Engineering](https://catalogue.ualberta.ca/Course/Details?subjectCode=CMPUT&catalog=301). Winter 2018, Lab H01.  
+**Supervisor:** Sina Dezfuli
 
 ## License
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
