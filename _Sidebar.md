@@ -1,12 +1,13 @@
 [Home](../wiki/Home)
-
+-
 [User Stories](../wiki/User-Stories)  
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
 [Storyboard](../wiki/Storyboard)  
-[Course Information and Licensing](../wiki/Course-Information-and-Licensing)
+[Course Information](../wiki/Course-Information)  
+[License](../wiki/License)
 
-**Requirements Specification**
+## Requirements Specification
 1. [Task Basics](../wiki/Task-Basics)
 2. [Task Details](../wiki/Task-Details)
 3. [User Profile](../wiki/User-Profile)
