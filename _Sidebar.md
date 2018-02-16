@@ -4,6 +4,7 @@
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
 [Storyboard](../wiki/Storyboard)
+[Use Cases](../wiki/Use-Cases)
 
 ### Use Cases
 1. [Task Basics](../wiki/Task-Basics)
