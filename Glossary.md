@@ -1,6 +1,6 @@
 | Term | Definition |
 | ---: | :--------- |
-| assigned | A task status indicating the task has been delegated to the provider of the winning bid. |
+| assigned | A task status indicating the task has been delegated to the provider with the winning bid. |
 | bidded | A task status indicating at least one provider has bid on the task. |
 | done | A task status indicating the task has been completed and has been denoted by the requester as such. |
 | requested | A task status indicating the task has been assigned to a provider but is not yet completed. |
