@@ -1,6 +1,6 @@
 # Task Bidding
 ## 5.1. Bid On a Task
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | BidOnTask |
 | User Story  | [US05.01.01](../wiki/User-Stories#us-050101) |
@@ -13,7 +13,7 @@
 | Exceptions | **5.1.00 - Invalid Bid Amount**<br> 1. User is prompted that the value they entered for the bid is invalid. <br>2. User fixes their bid |
 
 ## 5.2. View List of Requested and Bid On Tasks
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | ViewListOfRequestedAndBiddedTasks |
 | User Story  | [US05.02.01](../wiki/User-Stories#us-050201) |
@@ -25,7 +25,7 @@
 | Basic Flow  | 1. User selects to view tasks<br>2. A list of tasks is shown, which can be filtered by status<br>3. The user selects Requested/Bidded Status filter<br>4. All tasks with requested/bidded are displayed by the system |
 
 ## 5.3. Notified of Bid on Requested Task
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | NotifiedOfBidOnRequestedTask |
 | User Story  | [US05.03.01](../wiki/User-Stories#us-050301) |
@@ -37,7 +37,7 @@
 | Basic Flow  | 1. TP bids on a task listed by the TR<br>2. TR gets a notification that their task has been bid on<br>3. System offers to take them to the task information |
 
 ## 5.4. Requestor View Requested Tasks With Bids
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | ViewRequestedTasksWithBids |
 | User Story  | [US05.04.01](../wiki/User-Stories#us-050401) |
@@ -49,7 +49,7 @@
 | Basic Flow  | 1. TR selects the appropriate filter for listed tasks<br>2. The list is updated by system to show only those tasks matching 'Requested' and 'Bidded' statuses<br>3. TR can select one to see further details or modify it |
 
 ## 5.5. View Bids On a Requested Task
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | ViewBidsOnRequestedTask |
 | User Story  | [US05.05.01](../wiki/User-Stories#us-050501) |
@@ -61,7 +61,7 @@
 | Basic Flow  | 1. TR selects a requested task with bids from list<br>2. The task selected displays full summary including any bids placed on it  |
 
 ## 5.6. Accept Bid on Requested Task
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | AcceptBidOnRequestedTask |
 | User Story  | [US05.06.01](../wiki/User-Stories#us-050601) |
@@ -72,8 +72,9 @@
 | Postcondition  | The bid is accepted. |
 | Basic Flow  | 1. TR selects the task they wish to accept a bid for<br>2. The task summary displays<br>3. The TR is given an option to accept a bid on the task shown<br>4. TR selects bid; system updates to reflect information |
 | Exceptions | **5.6.00 - Task Already Accepted**<br>1. TR is notified that the a bid has already been accepted for the task |
+
 ## 5.7. Decline a Bid On a Requested Task
-| Title  | Description |
+| **Title** | **Description** |
 | ------------- | ------------- |
 | Name | DeclineBidOnRequestedTask |
 | User Story  | [US05.07.01](../wiki/User-Stories#us-050701) |
