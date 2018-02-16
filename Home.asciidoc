@@ -1,5 +1,3 @@
-## Credits
+*Supervisor:* Sina Dezfuli
 
-**Supervisor:** Sina Dezfuli
-
-**/CMPUT301W18T11/WhoseLineIsItAnyway** © 2018 Samuel Dolha (https://github.com/Sartaglo[Sartaglo]), Mark Griffith (https://githubc.com/markygriff[markygriff]), Ben Ha (https://github.com/benha0898[benha0898]), Nafee Khan (https://github.com/nafeekhan[nafeekhan]), Brad Ofrim (https://github.com/bofrim[bofrim]), and Lucas Thalen (https://github.com/lucasthalen[lucasthalen]).
+/CMPUT301W18T11/WhoseLineIsItAnyway © 2018 Samuel Dolha (https://github.com/Sartaglo[Sartaglo]), Mark Griffith (https://githubc.com/markygriff[markygriff]), Ben Ha (https://github.com/benha0898[benha0898]), Nafee Khan (https://github.com/nafeekhan[nafeekhan]), Brad Ofrim (https://github.com/bofrim[bofrim]), and Lucas Thalen (https://github.com/lucasthalen[lucasthalen]).
