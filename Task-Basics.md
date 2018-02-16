@@ -13,7 +13,7 @@
 | Exceptions | **(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.1.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol> |
 
 ## 1.2.1. View Tasks
-| **Title** | **Description** |
+| Title | Description |
 | ---------------- | ---------------- |
 | Name | ViewTasks |
 | User Story  | [US 01.02.01](../wiki/User-Stories#us-010201) |
@@ -26,7 +26,7 @@
 | Exceptions  | **(1.2.1.00)** Task Requester has no tasks to display:<ol><li>System informs Task Requester he or she has no tasks to view.</li></ol>**(1.2.1.01)** A server connection cannot be established:<ol><li>System informs Task Requester his or her list of tasks will be made available the next time a server connection is established.</li></ol> |
 
 ## 1.3.1. Edit Task
-| **Title** | **Description** |
+| Title | Description |
 | ---------------- | ---------------- |
 | Name | EditTask  |
 | User Story  | [US 01.03.01](../wiki/User-Stories#us-010301) |
@@ -39,7 +39,7 @@
 | Exceptions  | **(1.3.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.3.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol>**(1.3.1.02)** A server connection cannot be established:<ol><li>System informs Task Requester his or her list of tasks will be made available the next time a server connection is established.</li></ol> |
 
 ## 1.4.1. Delete Task
-| **Title** | **Description** |
+| Title | Description |
 | ---------------- | ---------------- |
 | Name | DeleteTask  |
 | User Story  | [US 01.04.01](../wiki/User-Stories#us-010401) |
