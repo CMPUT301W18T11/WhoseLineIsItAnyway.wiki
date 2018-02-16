@@ -21,5 +21,5 @@
 | Precondition | There are available tasks; the requester knows which one to select; the task has been assigned; task status is not already set to 'requested' |
 | Postcondition | The task is updated by the system to show its status as 'requested' |
 | Basic Flow | 1. Task is selected by the task requester from a list<br>2. The task requester clicks a button to set the selected task as requested<br>3. System updates the record to show a status of 'requested'<br>4. All users see updated status 'Requested' on the task |
-| Exceptions  | **7.2.00 - Task has not been assigned**<br> 1. TR notified that the task has not been set to assigned <br> **7.2.01 - Task already marked as 'requested'** <br> 1. RE is notified that the task has already been marked as requested |
+| Exceptions  | **7.2.00 - Task has not been assigned**<br> 1. TR notified that the task has not been set to assigned <br> **7.2.01 - Task already marked as 'requested'** <br> 1. TR is notified that the task has already been marked as requested |
 | Related&nbsp;Artifacts | [US 07.02.01](../wiki/User-Stories#us-070201) |
