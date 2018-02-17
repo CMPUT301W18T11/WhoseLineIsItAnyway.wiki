@@ -7,6 +7,6 @@ Version 1.00 02-16-2018
 
 <details> 
   <summary>Version 1.00: Published 02-16-2018  </summary>
-<a jref="images/storyboard_02-16-2018"><Storyboard></a>
+<a href="images/storyboard_02-16-2018.png">Storyboard</a>
 [[/images/storyboard_02-16-2018.png]]
 </details>
