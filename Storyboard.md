@@ -1,6 +1,6 @@
 # Current Version  
 Version 1.00 02-16-2018  
-[Storyboard version 1.0 PNG](images/storyboard_02-16-2018.png)<br><br>
+[Storyboard >>](images/storyboard_02-16-2018.png)<br><br>
 [[/images/storyboard_02-16-2018.png]]  
 
 # Previous Versions<br>
