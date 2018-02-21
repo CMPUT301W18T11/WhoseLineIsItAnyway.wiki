@@ -1,7 +1,7 @@
 ## First Half -- Ends Monday, 19 March 2018, 4:00 PM
 
 ### Milestone 1 -- March 5
-**Description:** Task Requestor is able to add new tasks, view, edit, and delete their tasks.
+**Description:** Task Requester is able to add new tasks, view, edit, and delete their tasks.
 
 **Deliverables:**
 * Main activity user interface is designed
