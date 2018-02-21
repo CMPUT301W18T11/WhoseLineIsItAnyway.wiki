@@ -13,7 +13,7 @@ As a task requester, I want the maximum length of the task description to be at 
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
 ### US 01.03.01
-As a task requester, I want to edit the details for any one of my tasks.
+As a task requester, I want to edit the details for any one of my tasks with status: requested.
 
 ### US 01.04.01
 As a task requester, I want to delete a task of mine.
