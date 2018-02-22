@@ -68,7 +68,7 @@ Support associating location data with tasks, and viewing images and associating
 * [US 09.01.01](../wiki/User-Stories#us090101), [US 09.02.01](../wiki/User-Stories#us090201), and [US 09.03.01](../wiki/User-Stories#us090301), [US 10.01.01](../wiki/User-Stories#us100101), and [US 10.02.01](../wiki/User-Stories#us100201), [US 10.03.01](../wiki/User-Stories#us100301).
 
 ## Sixth Milestone
-**Deadline:** Monday, April 9<sup>th</sup>, 2018.
+**Release Date:** Monday, April 9<sup>th</sup>, 2018.
 
 ### Description
 Support task searching and filtering.
