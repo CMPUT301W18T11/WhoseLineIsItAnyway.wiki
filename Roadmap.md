@@ -56,6 +56,7 @@ Support user creation and deletion and user profile viewing and editing.
 * Design the user profile viewing and editing interfaces.
 * Design the login interface.
 * [US 03.01.01](../wiki/User-Stories#us030101), [US 03.02.01](../wiki/User-Stories#us030201), and [US 03.03.01](../wiki/User-Stories#us030301).
+* **WOW FACTOR** Multi-dimensional ratings/reviews for each user
 
 ## Fifth Milestone
 **Release Date:** Monday, April 2<sup>nd</sup>, 2018.
