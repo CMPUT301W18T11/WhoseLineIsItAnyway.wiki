@@ -3,7 +3,7 @@
 Version 1.0 (YYYY-MM-DD)
 [![images/storyboard_02-24-2018.png](images/storyboard_02-24-2018.png)](images/storyboard_02-24-2018.png)
 
-$ Previous Versions
+# Previous Versions
 <details>
   <summary>Version 1.0 (2018-02-16)</summary>
 
