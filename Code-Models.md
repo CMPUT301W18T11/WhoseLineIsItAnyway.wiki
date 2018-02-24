@@ -8,6 +8,3 @@ Version 1.0 (YYYY-MM-DD)
   <a href="images/storyboard_02-16-2018.png">storyboard_02-16-2018.png</a>
    <img src="images/storyboard_02-16-2018.png">
 </details>
-# Previous Versions
-
-[![images/storyboard_02-16-2018.png](images/storyboard_02-16-2018.png)](images/storyboard_02-16-2018.png)
