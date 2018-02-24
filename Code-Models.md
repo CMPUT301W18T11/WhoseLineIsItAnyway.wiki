@@ -5,8 +5,8 @@ Version 1.0 (YYYY-MM-DD)
 
 <details>
   <summary>Version 1.0 (2018-02-16)</summary>
-  <A href="images/storyboard_02-16-2018.png">storyboard_02-16-2018.png</a>
-<img src="images/storyboard_02-16-2018.png" />
+  <a href="images/storyboard_02-16-2018.png">storyboard_02-16-2018.png</a>
+   <img src="images/storyboard_02-16-2018.png">
 </details>
 # Previous Versions
 
