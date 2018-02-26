@@ -1,13 +1,25 @@
 # Current Version
 Version 1.0 (2018-02-26)<br>
-Main Interface:
+<details>
+    <summary>Main Interface</summary>
+
 [![images/mockup_main_2018-02-26.png](images/mockup_main_2018-02-26.png)](images/mockup_main_2018-02-26.png)
+
+</details>
 <br>
-Tasks Management Interface<br>
+<details>
+    <summary>Tasks Management Interface</summary>
+
 [![images/mockup_taskdetails_2018-02-26.png](images/mockup_taskdetails_2018-02-26.png)](images/mockup_taskdetails_2018-02-26.png)
+
+</details>
 <br>
-User Profile Interface<br>
+<details>
+    <summary>User Profile Interface</summary>
+
 [![images/mockup_userprofile_2018-02-26.png](images/mockup_userprofile_2018-02-26.png)](images/mockup_userprofile_2018-02-26.png)
+
+</details>
 
 # Previous Versions
 <details>
