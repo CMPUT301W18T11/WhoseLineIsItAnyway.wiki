@@ -19,7 +19,7 @@ Support Task Requester adding, viewing, editing, and deleting his or her own tas
 * [US 01.01.01](../wiki/User-Stories#us010101), [US 01.01.02](../wiki/User-Stories#us010102), [US 01.01.03](../wiki/User-Stories#us010103), [US 01.02.01](../wiki/User-Stories#us010201), [US 01.03.01](../wiki/User-Stories#us010301), [US 01.04.01](../wiki/User-Stories#us010401), and [US 08.01.01](../wiki/User-Stories#us080101).
 
 ## Second Milestone
-**Release Date:** Monday, March 12<sup>nd</sup>, 2018.
+**Release Date:** Monday, March 12<sup>th</sup>, 2018.
 
 ### Description
 Support Task Provider viewing and bidding on tasks owned by Task Requesters.
