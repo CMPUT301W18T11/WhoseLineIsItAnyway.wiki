@@ -1,6 +1,5 @@
 # Current Version
-<details>
-<summary>Version 1.0 (2018-02-26)</summary>
+Version 1.0 (2018-02-26)
 
 <details>
 <summary>Main Interface</summary>
@@ -18,6 +17,5 @@
 <summary>User Profile Interface</summary>
 
 [![images/mockup_userprofile_2018-02-26.png](images/mockup_userprofile_2018-02-26.png)](images/mockup_userprofile_2018-02-26.png)
-	
-</details>
+
 </details>
