@@ -10,8 +10,7 @@ Support Task Requester adding, viewing, editing, and deleting his or her own tas
 
 ### Deliverables
 * Design the "All Tasks" interface.
-* Design the navigation interface.
-* Design the "My Tasks" interface.
+* Design the "Requested Tasks" interface.
 * Design the task viewing, task editing, and task creation interfaces.
 * Implement server connectivity.
 * Persist task data to the server.
