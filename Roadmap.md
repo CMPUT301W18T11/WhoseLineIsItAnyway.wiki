@@ -25,6 +25,7 @@ Support Task Provider viewing and bidding on tasks owned by Task Requesters.
 
 ### Deliverables
 * Design the "My Bids" interface.
+* Design bid viewing, bid editing, and bid creation interfaces.
 * Implement viewing of all tasks.
 * [US 05.01.01](../wiki/User-Stories#us050101), [US 05.02.01](../wiki/User-Stories#us050201), [US 05.03.01](../wiki/User-Stories#us050301), [US 05.04.01](../wiki/User-Stories#us050401), [US 05.05.01](../wiki/User-Stories#us050501), [US 05.06.01](../wiki/User-Stories#us050601), and [US 05.07.01](../wiki/User-Stories#us050701).
 
