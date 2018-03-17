@@ -38,7 +38,7 @@
 | Basic&nbsp;Flow | <ol><li>Task Requester selects a task to edit.</li><li>System displays a task editing screen preloaded with the task's details.</li><li>Task Requester edits task details and submits his or her changes.</li><li>System updates task details and returns to the previous screen. |
 | Exceptions  | **(1.3.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.3.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol>**(1.3.1.02)** A server connection cannot be established:<ol><li>System informs Task Requester his or her list of tasks will be made available the next time a server connection is established.</li></ol>**(1.3.1.02)** TR attempts to edit a bidded task<ol><li>TR is informed by system this is not possible since the task has been bidded on.</li></ol> |
 | Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li></ul> |
-| Related&nbsp;Artifacts | [US 01.03.01](../wiki/User-Stories#us-010301)<br>[Customer Communication 01.03.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951441#p2512802)<br>[CC 01.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951155) |
+| Related&nbsp;Artifacts | [US 01.03.01](../wiki/User-Stories#us-010301)<br>[CC 01.03.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951441#p2512802)<br>[CC 01.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951155) |
 
 ## 1.4.1. Delete Task
 | Title | Description |
@@ -275,7 +275,7 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Postcondition  | 1. (If Add Task was clicked)A new task is added to Task Requester's tasks list, with initial status: requested; changes take place automatically once connectivity is established. <br> 2. (If existing task was clicked) Edits are successfully logged.Changes take place once connectivity is regained. |
 | Basic Flow  | 1. System prompts Task Requester to enter task title and description.<br> 2. Task Requester enters task title and description.<br> 3. System adds the task to Task Requester's tasks list while offline. <br> 4. Once system connects to serve, system synchronizes changes.|
 | Exceptions  | **8.1.00 - The task to add is a duplicate**<br>1. System informs user of duplicate<br>2. TR cancels or changes the entry to save<br>**8.1.01 - Task incorrectly filled out**<br>1. User is prompted with options to fix input<br>2. TR fixes input<br>3. The task is saved<br>**8.1.02 - Intervening Bid in Task Sync**<br>1. User is informed that a bid was placed during offline edits<br>2. System gives the bid priority<br>3. TR informed that a bid has been placed during offline editing<br>4. TR edits are cancelled  |
-| Related&nbsp;Artifacts | [US 08.01.01](../wiki/User-Stories#us-080101)<br>[Customer Communication 08.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=954028#p2522726) |
+| Related&nbsp;Artifacts | [US 08.01.01](../wiki/User-Stories#us-080101)<br>[CC 08.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=954028#p2522726) |
 
 # 9. Photographs
 ## 9.1. Attach Photo
