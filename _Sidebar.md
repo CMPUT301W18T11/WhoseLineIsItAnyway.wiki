@@ -7,4 +7,4 @@
 [Storyboard](../wiki/Storyboard)  
 [Object-Oriented Design](../wiki/Object-Oriented-Design)  
 [User Interface Mockup](../wiki/Interface-Models)
-[Code Reuse](../wiki/Code-Reuse)
+<br>[Code Reuse](../wiki/Code-Reuse)
