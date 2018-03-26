@@ -134,8 +134,9 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Precondition  | Task Provider knows what task they wish to bid on. |
 | Postcondition  | Task Provider has placed bid on a task. |
 | Basic Flow  | 1. TP is provided a list of open tasks<br>2. TP selects a task they would like to bid for<br>3. TP makes a bid<br>4. System updates with new information|
-| Exceptions | **(5.1.00) - Invalid Bid Amount**<br> 1. TP is prompted that the value they entered for the bid is invalid. <br>2. TP fixes their bid |
-| Related&nbsp;Artifacts | [US05.01.01](../wiki/User-Stories#us-050101) |
+| Exceptions | **(5.1.00) - Invalid Bid Amount**<br> 1. TP is prompted that the value they entered for the bid is invalid. <br>2. TP fixes their bid | 
+|Notes | <ul><li>Successive bids on the same task by a user should overwrite earlier bids by the same user</li></ul> |
+| Related&nbsp;Artifacts | [US05.01.01](../wiki/User-Stories#us-050101)<br>[CC 05.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=974846) |
 
 ## 5.2. View List of Requested and Bid On Tasks
 | **Title** | **Description** |
