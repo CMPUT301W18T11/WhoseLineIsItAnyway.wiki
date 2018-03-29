@@ -66,7 +66,6 @@
 | Postcondition | The selected task's details are displayed to Requester/Provider. |
 | Basic&nbsp;Flow | <ol><li>Requester/Provider selects a task.</li><li>System displays a task details screen filled with the selected task's details. |
 | Related&nbsp;Artifacts | [US02.01.01](../wiki/User-Stories#us-020101) |
-|
 
 # 3. User Profile
 ## 3.1.1. Create User
@@ -160,7 +159,8 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Precondition  | Task requester has listed a task; Task Provider makes a bid on the task requester's task. |
 | Postcondition  | Task Requester is notified that their task has been bid on. |
 | Basic Flow  | 1. TP bids on a task listed by the TR<br>2. TR gets a notification that their task has been bid on<br>3. System offers to take them to the task information |
-| Related&nbsp;Artifacts | [US05.03.01](../wiki/User-Stories#us-050301) |
+| Notes | <ul><li>Within-activity notifications (ex. Toasts) are acceptable for this purpose.</li></ul>
+| Related&nbsp;Artifacts | [US05.03.01](../wiki/User-Stories#us-050301)<br>[CC 05.03.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=976333#p2584630) |
 
 ## 5.4. Requestor View Requested Tasks With Bids
 | **Title** | **Description** |
@@ -290,7 +290,8 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Postcondition  | On success, photo is added as a viewable detail to the task  |
 | Basic Flow  | 1. System prompts Task Requester to Choose a photo <br>2. Task Requester is shown his/her photos <br>3. Task Requester browses and chooses photo <br>4. Selected photo is added to task viewable details  |
 | Execeptions | **9.1.00 Photo size is over 65535 bytes**<br>1. System displays error<br>2. System returns to upload window |
-| Related&nbsp;Artifacts | [US02.09.01](../wiki/User-Stories#us-090101) & [US02.09.02](../wiki/User-Stories#us-090201) |
+| Notes | <ul><li>Multiple photos are allowed. The limit is individual</li></ul> |
+| Related&nbsp;Artifacts | [US02.09.01](../wiki/User-Stories#us-090101) & [US02.09.02](../wiki/User-Stories#us-090201)<br>[CC 09.01.00](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=976839#p2584636) |
 
 ## 9.2. View Task Photo
 | Title  | Description |
@@ -316,7 +317,8 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Precondition  | Task Requester knows their location.|
 | Postcondition  |On success the location gets added to the application’s map, and is viewable to other account holders.|
 | Basic Flow  | 1. TR navigates to Add Task or Edit Task page(for an existing task) from Main Landing page.<br> 2. TR clicks on “Add Location” button. <br> 3. TR either enters address or marks it on a popup map.<br> 4. TR saves edits.|
-| Related&nbsp;Artifacts | [US.10.01.01](../wiki/User-Stories#us-100101) |
+| Notes | <ul><li>Location is not a mandatory entry</li><li>Point-on-Map is fine, addresses not required.</li></ul> |
+| Related&nbsp;Artifacts | [US 10.01.01](../wiki/User-Stories#us-100101)<br>[CC 10.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=977645#p2584986)<br>[CC 10.01.02](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=976839#p2584636) |
 
 ## 10.2. View Task Geo Location
 | **Title** | **Description** |
