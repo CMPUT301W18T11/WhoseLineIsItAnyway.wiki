@@ -10,7 +10,7 @@
 | Postcondition | A task is added to Task Requester's list of tasks with the inputted title and description and its status set to "requested". |
 | Basic&nbsp;Flow | <ol><li>System prompts Task Requester to enter the task's title and description.</li><li>Task Requester enters the task's title and description.</li><li>System adds the task to Task Requester's list of tasks.</li></ol> |
 | Exceptions | **(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.1.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol> |
-| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li><li>Task Description must be min 300 chars</li></ul> |
+| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li><li>Task Description must allow min 300 chars</li></ul> |
 | Related&nbsp;Artifacts | [US 01.01.01](../wiki/User-Stories#us-010101)<br>[CC 01.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951155) |
 
 ## 1.2.1. View Tasks
@@ -37,7 +37,7 @@
 | Postcondition | The task's details are updated. |
 | Basic&nbsp;Flow | <ol><li>Task Requester selects a task to edit.</li><li>System displays a task editing screen preloaded with the task's details.</li><li>Task Requester edits task details and submits his or her changes.</li><li>System updates task details and returns to the previous screen. |
 | Exceptions  | **(1.3.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.3.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol>**(1.3.1.02)** A server connection cannot be established:<ol><li>System informs Task Requester his or her list of tasks will be made available the next time a server connection is established.</li></ol>**(1.3.1.02)** TR attempts to edit a bidded task<ol><li>TR is informed by system this is not possible since the task has been bidded on.</li></ol> |
-| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li><li>Task Description must be min 300 chars</li></ul> |
+| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li><li>Task Description must allow min 300 chars</li></ul> |
 | Related&nbsp;Artifacts | [US 01.03.01](../wiki/User-Stories#us-010301)<br>[CC 01.03.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951441#p2512802)<br>[CC 01.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951155) |
 
 ## 1.4.1. Delete Task
