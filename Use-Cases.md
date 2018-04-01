@@ -10,7 +10,7 @@
 | Postcondition | A task is added to Task Requester's list of tasks with the inputted title and description and its status set to "requested". |
 | Basic&nbsp;Flow | <ol><li>System prompts Task Requester to enter the task's title and description.</li><li>Task Requester enters the task's title and description.</li><li>System adds the task to Task Requester's list of tasks.</li></ol> |
 | Exceptions | **(1.1.1.00)** The inputted parameters represent a duplicate of another task in Task Requester's list of tasks:<ol><li>System informs Task Requester such a task already exists.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester cancels the operation or submits fixed input and System evaluates the fixed input.</li></ol>**(1.1.1.01)** One or more inputted parameters are invalid:<ol><li>System informs Task Requester the input is invalid.</li><li>System prompts Task Requester to fix the input.</li><li>Task Requester fixes the input.</li><li>System adds the task too Task Requester's list of tasks.</li></ol> |
-| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li></ul> |
+| Notes | <ul><li>Task title length must allow a minimum of 30 characters.</li><li>Task Description must be max 300 chars</li></ul> |
 | Related&nbsp;Artifacts | [US 01.01.01](../wiki/User-Stories#us-010101)<br>[CC 01.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=951155) |
 
 ## 1.2.1. View Tasks
