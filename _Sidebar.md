@@ -5,6 +5,6 @@
 [Glossary](../wiki/Glossary)  
 [Roadmap](../wiki/Roadmap)  
 [Storyboard](../wiki/Storyboard)  
-[Object-Oriented Design](../wiki/Object-Oriented-Design)  
+[UML Diagram - Object-Oriented Design](../wiki/Object-Oriented-Design)  
 [User Interface Mockup](../wiki/Interface-Models)
 <br>[Code Reuse](../wiki/Code-Reuse)
