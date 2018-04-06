@@ -20,7 +20,7 @@ Version 1.2 (2018-03-17)
 
 </details>
 
-## Model Class Relationships
+# Model Class Relationships
 
 ### Aggregations & Compositions
 * The User class has one PhoneNumber and one EmailAddress.
