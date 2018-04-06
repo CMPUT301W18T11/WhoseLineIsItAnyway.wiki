@@ -290,8 +290,8 @@ Exceptions | **(3.3.1.00)** A server connection cannot be established:<ol><li>Sy
 | Postcondition  | On success, photo is added as a viewable detail to the task  |
 | Basic Flow  | 1. System prompts Task Requester to Choose a photo <br>2. Task Requester is shown his/her photos <br>3. Task Requester browses and chooses photo <br>4. Selected photo is added to task viewable details  |
 | Execeptions | **9.1.00 Photo size is over 65535 bytes**<br>1. System displays error<br>2. System returns to upload window |
-| Notes | <ul><li>Multiple photos are allowed. The limit is individual</li></ul> |
-| Related&nbsp;Artifacts | [US02.09.01](../wiki/User-Stories#us-090101) & [US02.09.02](../wiki/User-Stories#us-090201)<br>[CC 09.01.00](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=976839#p2584636) |
+| Notes | <ul><li>Multiple photos are allowed. The limit is individual</li><li>Minimum limit of attached photos is 10</li></ul> |
+| Related&nbsp;Artifacts | [US02.09.01](../wiki/User-Stories#us-090101) & [US02.09.02](../wiki/User-Stories#us-090201)<br>[CC 09.01.00](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=976839#p2584636)<br>[CC 09.01.01](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=982275#p2598177) |
 
 ## 9.2. View Task Photo
 | Title  | Description |
