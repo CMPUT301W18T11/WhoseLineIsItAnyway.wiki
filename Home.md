@@ -1,5 +1,7 @@
 # Welcome!
 
+## Promotional Video
+
 &nbsp;
 
 [![Promo Video](images/PromoVideoThumbnail.png)](https://www.youtube.com/watch?v=sNGqc7yKEXA&feature=youtu.be)
