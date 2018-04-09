@@ -1,6 +1,9 @@
 # Welcome!
 
-## Promotional Video
+### What is TaskMaster
+TaskMaster is our application created CMPUT 301 in the Winter 2018 semester. TaskMaster takes the convenience of manual labour and puts it directly in the hands of its users. With TaskMaster, anyone can request a task for others to bid on. Once you have chosen a bid, all that is left to do is wait for the bidder to carry out your task! And with TaskMaster's all-new review system, you can always be certain your tasks are in safe hands. :raised_hands:
+
+### Promotional Video
 
 &nbsp;
 
@@ -8,12 +11,12 @@
 
 &nbsp;
 
-## Course Information
+### Course Information
 
 [CMPUT 301 - Introduction to Software Engineering](https://catalogue.ualberta.ca/Course/Details?subjectCode=CMPUT&catalog=301)<br>Winter 2018, Lab H01<br>
 **Supervisor:** Sina Dezfuli
 
-## License
+### License
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
 
 <http://www.apache.org/licenses/LICENSE-2.0>
