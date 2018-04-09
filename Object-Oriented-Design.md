@@ -3,9 +3,6 @@
 Version 3.0 (2018-04-08)
 [![images/design_2018-04-09.png](images/design_2018-04-09.png)](images/design_2018-04-09.png)
 
-Version 1.2 (2018-03-17)
-[![images/design_2018-03-19.png](images/design_2018-03-19.png)](images/design_2018-03-19.png)
-
 # Previous Versions
 
 <details>
