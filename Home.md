@@ -1,7 +1,18 @@
 # Welcome!
 
 ### What is TaskMaster
+<table width="100%" align="center">
+<tr>
+<td>
+
+![Logo](images/potential_logo.png)
+</td>
+
+<td>
 TaskMaster is our application created CMPUT 301 in the Winter 2018 semester. TaskMaster takes the convenience of manual labour and puts it directly in the hands of its users. With TaskMaster, anyone can request a task for others to bid on. Once you have chosen a bid, all that is left to do is wait for the bidder to carry out your task! And with TaskMaster's all-new review system, you can always be certain your tasks are in safe hands. :raised_hands:
+</td>
+</tr>
+</table>
 
 ### Promotional Video
 
