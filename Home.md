@@ -1,7 +1,7 @@
 # Welcome!
 
 ### What is TaskMaster
-<table width="100%" align="center">
+<table width="100%" align="center" border="0px">
 <tr>
 <td>
 
