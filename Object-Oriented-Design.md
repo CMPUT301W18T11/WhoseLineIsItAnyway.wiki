@@ -9,6 +9,13 @@ Version 1.2 (2018-03-17)
 # Previous Versions
 
 <details>
+  <summary>Version 1.2 (2018-03-19)</summary>
+
+[![images/design_2018-03-19.png](images/design_2018-03-19.png)](images/design_2018-03-19.png)
+
+</details>
+
+<details>
   <summary>Version 1.1 (2018-03-17)</summary>
 
 [![images/design_2018-03-17.png](images/design_2018-03-17.png)](images/design_2018-03-17.png)
