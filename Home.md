@@ -1,3 +1,11 @@
+# Welcome!
+
+&nbsp;
+
+[![Promo Video](images/PromoVideoThumbnail.png)](https://www.youtube.com/watch?v=sNGqc7yKEXA&feature=youtu.be)
+
+&nbsp;
+
 ## Course Information
 
 [CMPUT 301 - Introduction to Software Engineering](https://catalogue.ualberta.ca/Course/Details?subjectCode=CMPUT&catalog=301)<br>Winter 2018, Lab H01<br>
