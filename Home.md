@@ -5,7 +5,7 @@
 <tr>
 <td>
 
-![Logo](images/potential_logo.png)
+[![Logo](images/potential_logo.png)](images/potential_logo.png)
 </td>
 
 <td>
